@@ -1,0 +1,19 @@
+﻿@model Microsoft.AspNet.Identity.EntityFramework.IdentityRole
+
+<h3>هل أنت متأكد من خيار الحذف؟</h3>
+<div>
+    <hr />
+    <dl class="dl-horizontal">
+
+    </dl>
+
+    @using (Html.BeginForm())
+    {
+        @Html.AntiForgeryToken()
+
+        <div class="form-actions no-color">
+            <input type="submit" value="حذف" class="btn btn-primary" /> |
+            @Html.ActionLink("العودة إلى القائمة", "Index")
+        </div>
+    }
+</div>

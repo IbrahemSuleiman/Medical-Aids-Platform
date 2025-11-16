@@ -1,0 +1,89 @@
+﻿@model Medical_Services.Models.BloodDonation
+@using Microsoft.AspNet.Identity
+@using Medical_Services.Models
+
+@{
+    var db = new ApplicationDbContext();
+    var user = db.Users.Where(a => a.Id == Model.UserId).SingleOrDefault();
+    BloodDonation BloodDonation = db.BloodDonations.Where(a => a.UserId == Model.UserId && a.DonateDate==Model.DonateDate).SingleOrDefault();
+    var donatedate = System.DateTime.Now.ToString();
+}
+
+@{
+    ViewBag.Title = "Delete";
+    Layout = "~/Views/Shared/_MainLayout.cshtml";
+}
+
+<h2>حذف طلب التبرع</h2>
+
+<h3>هل أنت متأكد من خيار الحذف؟</h3>
+<div>
+    <hr />
+    <dl class="dl-horizontal">
+        <dt>
+            اسم المشترك
+        </dt>
+
+        <dd>
+            @user.UserName
+        </dd>
+
+        <dt>
+            @Html.DisplayNameFor(model => model.BloodGroup)
+        </dt>
+
+        <dd>
+            @BloodDonation.BloodGroup@BloodDonation.Rhesus
+        </dd>
+
+        <dt>
+            @Html.DisplayNameFor(model => model.Hemoglobin)
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.Hemoglobin)
+        </dd>
+
+        <dt>
+            @Html.DisplayNameFor(model => model.HealhState)
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.HealhState)
+        </dd>
+
+        <dt>
+            @Html.DisplayNameFor(model => model.ContagiousDisease)
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.ContagiousDisease)
+        </dd>
+
+        <dt>
+            @Html.DisplayNameFor(model => model.Message)
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.Message)
+        </dd>
+
+        <dt>
+            @Html.DisplayNameFor(model => model.DonateDate)
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.DonateDate)
+        </dd>
+
+    </dl>
+
+    @using (Html.BeginForm()) {
+        @Html.AntiForgeryToken()
+
+        <div class="form-actions no-color">
+            <input type="submit" value="حذف" class="btn btn-primary" /> |
+            @Html.ActionLink("العودة إلى القائمة", "Index")
+        </div>
+    }
+</div>

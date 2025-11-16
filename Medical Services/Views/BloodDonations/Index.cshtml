@@ -1,0 +1,93 @@
+﻿@model IEnumerable<Medical_Services.Models.BloodDonation>
+@using Microsoft.AspNet.Identity
+@using Medical_Services.Models
+
+
+@{
+    ViewBag.Title = "Index";
+    Layout = "~/Views/Shared/_MainLayout.cshtml";
+}
+
+<h2>التبرع بالدم</h2>
+
+
+<div>
+    @{
+        if (ViewBag.Result != null)
+        {
+            <h3>@ViewBag.Result</h3>
+        }
+        else
+        {
+
+            <table class="table">
+                <tr>
+                    @*<th>
+                            @Html.DisplayNameFor(model => model.user.UserName)
+                        </th>*@
+                    <th>
+                        @Html.DisplayNameFor(model => model.BloodGroup)
+                    </th>
+                    <th>
+                        @Html.DisplayNameFor(model => model.Hemoglobin)
+                    </th>
+                    <th>
+                        @Html.DisplayNameFor(model => model.HealhState)
+                    </th>
+                    <th>
+                        @Html.DisplayNameFor(model => model.ContagiousDisease)
+                    </th>
+                    <th>
+                        @Html.DisplayNameFor(model => model.Message)
+                    </th>
+                    <th>
+                        @Html.DisplayNameFor(model => model.DonateDate)
+                    </th>
+                    <th></th>
+                </tr>
+
+                @foreach (var item in Model)
+                {
+                    <tr>
+                        @*<td>
+                                @{
+                                    var db = new ApplicationDbContext();
+                                    var UserID = item.UserId;
+                                    var user = db.Users.Where(a => a.Id == UserID).SingleOrDefault();
+                                }
+                                @user.UserName
+                            </td>*@
+                        <td>
+                            @Html.DisplayFor(modelItem => item.bloodtypecategory.CategoryName)@Html.DisplayFor(modelItem => item.Rhesus)
+                        </td>
+                        <td>
+                            @Html.DisplayFor(modelItem => item.Hemoglobin)
+                        </td>
+                        <td>
+                            @Html.DisplayFor(modelItem => item.HealhState)
+                        </td>
+                        <td>
+                            @Html.DisplayFor(modelItem => item.ContagiousDisease)
+                        </td>
+                        <td>
+                            @Html.DisplayFor(modelItem => item.Message)
+                        </td>
+                        <td>
+                            @Html.DisplayFor(modelItem => item.DonateDate)
+                        </td>
+                        <td>
+                            @Html.ActionLink("تعديل", "Edit", new { id = item.Id }) |
+                            @Html.ActionLink("حذف", "Delete", new { id = item.Id })
+                        </td>
+                    </tr>
+                }
+
+            </table>
+
+            <p>
+                @Html.ActionLink("إنشاء طلب تبرع جديد", "Create")
+            </p>
+        }
+    }
+</div>
+

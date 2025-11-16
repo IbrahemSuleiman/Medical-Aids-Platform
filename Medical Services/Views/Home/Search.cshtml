@@ -1,0 +1,54 @@
+﻿@model IEnumerable<Medical_Services.Models.AllADDs>
+
+@{
+    ViewBag.Title = "Search";
+    Layout = "~/Views/Shared/_MainLayout.cshtml";
+}
+
+
+<div class="panel panel-default" style="padding:15px;">
+    <h1 class="panel-heading">نتائج البحث</h1>
+    <div class="row">
+        @foreach (var subItem in Model)
+        {
+            <div class="col-md-3 thumbnail img-size" style="margin-left:20px; margin-bottom:30px; height:150">
+                <img src="~/images/D1.jpg" width="150px" height="150px" />
+
+                <h3>@Html.DisplayFor(modelItem => subItem.Add_Type)</h3>
+                @if(subItem.Add_Type.Contains("إعلان تبرع بالدم"))
+                {
+                   <h4>@Html.DisplayFor(modelItem => subItem.BloodDonationAdd_bloodtype)</h4>
+                   @Html.ActionLink("التفاصيل", "Details_BloodDonation", new { AddID = subItem.BloodDonationAddid }, new { @class = "btn btn-primary" })
+                }
+
+                @if (subItem.Add_Type.Contains("إعلان احتياج زمرة دم"))
+                {
+                    <h4>@Html.DisplayFor(modelItem => subItem.BloodRequestAdd_bloodtype)</h4>
+                    @Html.ActionLink("التفاصيل", "Details_BloodRequestADD", new { AddID = subItem.BloodRequestAddid }, new { @class = "btn btn-primary" })
+                }
+
+
+                @if (subItem.Add_Type.Contains("إعلان احتياج دواء"))
+                {
+                    <h4>@Html.DisplayFor(modelItem => subItem.MedicineRequestAdd_name)</h4>
+                    @Html.ActionLink("التفاصيل", "Details_MedicineRequestADD", new { AddID = subItem.MedicineRequestAddid }, new { @class = "btn btn-primary" })
+                }
+
+               @if (subItem.Add_Type.Contains("إعلان تأمين دواء"))
+                {
+                    <h4>@Html.DisplayFor(modelItem => subItem.MedicineSupplyAdd_name)</h4>
+                    @Html.ActionLink("التفاصيل", "Details_MedicineSupplyADD", new { AddID = subItem.MedicineSupplyAddid }, new { @class = "btn btn-primary" })
+                }
+
+                
+                
+
+                
+                
+
+
+                
+            </div>
+        }
+    </div>
+</div>

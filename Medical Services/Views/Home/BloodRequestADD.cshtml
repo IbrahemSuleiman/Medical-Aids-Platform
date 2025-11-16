@@ -1,0 +1,148 @@
+﻿@model IEnumerable<Medical_Services.Models.BloodRequest>
+@using Microsoft.AspNet.Identity
+@using Medical_Services.Models
+
+
+@{
+    ViewBag.Title = "BloodRequestADD";
+    Layout = "~/Views/Shared/_MainLayout.cshtml";
+}
+
+
+<h1 style="margin-bottom:20px; color:mediumvioletred">إعلانات احتياج للدم </h1>
+
+@{
+    var db = new ApplicationDbContext();
+    var BloodRequests_1 = db.BloodRequests.Where(a => a.BloodTypeCategoryId == 1).ToList();
+    var BloodRequests_2 = db.BloodRequests.Where(a => a.BloodTypeCategoryId == 2).ToList();
+    var BloodRequests_3 = db.BloodRequests.Where(a => a.BloodTypeCategoryId == 3).ToList();
+    var BloodRequests_4 = db.BloodRequests.Where(a => a.BloodTypeCategoryId == 4).ToList();
+}
+
+<div class="row">
+
+    <div class="panel-heading alert alert-info">
+        <h1>زمرة الدم (A)</h1>
+    </div>
+    <div class="row panel-body">
+        @if (BloodRequests_1.Count > 0)
+        {
+            foreach (var subItem in BloodRequests_1)
+            {
+                var user = db.Users.Where(a => a.Id == subItem.UserId).SingleOrDefault();
+                <div class="col-md-3 thumbnail img-size" style="margin-right:20px; margin-left:20px; margin-bottom:30px; min-height:150px">
+                    <img src="~/images/D2.png" width="150px" height="150px" />
+                    <h3>
+                        @Html.DisplayFor(modelItem => subItem.BloodGroup)@Html.DisplayFor(modelItem => subItem.Rhesus)
+                    </h3>
+                    <h4>@user.UserType</h4>
+                    <h5>@Html.Raw(HttpUtility.HtmlDecode(Html.DisplayFor(model => subItem.Note).ToString()))</h5>
+                    @Html.ActionLink("التفاصيل", "Details_BloodRequestADD", "Home", new { AddID = subItem.Id }, new { @class = "btn btn-primary" })
+                </div>
+            }
+        }
+        else
+        {
+            <div class="col-md-12" style="margin-right:20px; margin-left:20px; margin-bottom:30px; min-height:150px">
+                <h3>
+                    عذراً، لا يوجد اعلانات مرتبطة بهذه الزمرة حتى الآن.
+                </h3>
+            </div>
+        }
+    </div>
+
+    <div class="panel-heading alert alert-info">
+        <h1>زمرة الدم (B)</h1>
+    </div>
+    <div class="row panel-body">
+        @if (BloodRequests_2.Count > 0)
+        {
+            foreach (var subItem in BloodRequests_2)
+            {
+                var user = db.Users.Where(a => a.Id == subItem.UserId).SingleOrDefault();
+                <div class="col-md-3 thumbnail img-size" style="margin-right:20px; margin-left:20px; margin-bottom:30px; min-height:150px">
+                    <img src="~/images/D2.png" width="150px" height="150px" />
+                    <h3>
+                        @Html.DisplayFor(modelItem => subItem.BloodGroup)@Html.DisplayFor(modelItem => subItem.Rhesus)
+                    </h3>
+                    <h4>@user.UserType</h4>
+                    <h5>@Html.Raw(HttpUtility.HtmlDecode(Html.DisplayFor(model => subItem.Note).ToString()))</h5>
+                    @Html.ActionLink("التفاصيل", "Details_BloodRequestADD", "Home", new { AddID = subItem.Id }, new { @class = "btn btn-primary" })
+                </div>
+            }
+        }
+        else
+        {
+            <div class="col-md-12" style="margin-right:20px; margin-left:20px; margin-bottom:30px; min-height:150px">
+                <h3>
+                    عذراً، لا يوجد اعلانات مرتبطة بهذه الزمرة حتى الآن.
+                </h3>
+            </div>
+        }
+    </div>
+
+
+    <div class="panel-heading alert alert-info">
+        <h1>زمرة الدم (AB)</h1>
+    </div>
+    <div class="row panel-body">
+        @if (BloodRequests_3.Count > 0)
+        {
+            foreach (var subItem in BloodRequests_3)
+            {
+                var user = db.Users.Where(a => a.Id == subItem.UserId).SingleOrDefault();
+                <div class="col-md-3 thumbnail img-size" style="margin-right:20px; margin-left:20px; margin-bottom:30px; min-height:150px">
+                    <img src="~/images/D2.png" width="150px" height="150px" />
+                    <h3>
+                        @Html.DisplayFor(modelItem => subItem.BloodGroup)@Html.DisplayFor(modelItem => subItem.Rhesus)
+                    </h3>
+                    <h4>@user.UserType</h4>
+                    <h5>@Html.Raw(HttpUtility.HtmlDecode(Html.DisplayFor(model => subItem.Note).ToString()))</h5>
+                    @Html.ActionLink("التفاصيل", "Details_BloodRequestADD", "Home", new { AddID = subItem.Id }, new { @class = "btn btn-primary" })
+                </div>
+            }
+        }
+        else
+        {
+            <div class="col-md-12" style="margin-right:20px; margin-left:20px; margin-bottom:30px; min-height:150px">
+                <h3>
+                    عذراً، لا يوجد اعلانات مرتبطة بهذه الزمرة حتى الآن.
+                </h3>
+            </div>
+        }
+    </div>
+
+
+
+    <div class="panel-heading alert alert-info">
+        <h1>زمرة الدم (O)</h1>
+    </div>
+    <div class="row panel-body">
+        @if (BloodRequests_4.Count > 0)
+        {
+            foreach (var subItem in BloodRequests_4)
+            {
+                var user = db.Users.Where(a => a.Id == subItem.UserId).SingleOrDefault();
+                <div class="col-md-3 thumbnail img-size" style="margin-right:20px; margin-left:20px; margin-bottom:30px; min-height:150px">
+                    <img src="~/images/D2.png" width="150px" height="150px" />
+                    <h3>
+                        @Html.DisplayFor(modelItem => subItem.BloodGroup)@Html.DisplayFor(modelItem => subItem.Rhesus)
+                    </h3>
+                    <h4>@user.UserType</h4>
+                    <h5>@Html.Raw(HttpUtility.HtmlDecode(Html.DisplayFor(model => subItem.Note).ToString()))</h5>
+                    @Html.ActionLink("التفاصيل", "Details_BloodRequestADD", "Home", new { AddID = subItem.Id }, new { @class = "btn btn-primary" })
+                </div>
+            }
+        }
+        else
+        {
+            <div class="col-md-12" style="margin-right:20px; margin-left:20px; margin-bottom:30px; min-height:150px">
+                <h3>
+                    عذراً، لا يوجد اعلانات مرتبطة بهذه الزمرة حتى الآن.
+                </h3>
+            </div>
+        }
+    </div>
+
+
+</div>

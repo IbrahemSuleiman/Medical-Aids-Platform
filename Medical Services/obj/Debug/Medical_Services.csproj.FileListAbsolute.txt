@@ -1,0 +1,989 @@
+H:\My Work 31-3-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\roslyn\csc.exe
+H:\My Work 31-3-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+H:\My Work 31-3-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+H:\My Work 31-3-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\roslyn\Microsoft.CodeAnalysis.dll
+H:\My Work 31-3-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+H:\My Work 31-3-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\roslyn\Microsoft.CSharp.Core.targets
+H:\My Work 31-3-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\roslyn\Microsoft.VisualBasic.Core.targets
+H:\My Work 31-3-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\roslyn\System.Collections.Immutable.dll
+H:\My Work 31-3-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\roslyn\System.Reflection.Metadata.dll
+H:\My Work 31-3-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\roslyn\vbc.exe
+H:\My Work 31-3-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\roslyn\VBCSCompiler.exe
+H:\My Work 31-3-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\roslyn\VBCSCompiler.exe.config
+H:\My Work 31-3-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Medical Services.dll.config
+H:\My Work 31-3-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Medical Services.dll
+H:\My Work 31-3-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Medical Services.pdb
+H:\My Work 31-3-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Antlr3.Runtime.dll
+H:\My Work 31-3-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\EntityFramework.dll
+H:\My Work 31-3-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\EntityFramework.SqlServer.dll
+H:\My Work 31-3-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.AspNet.Identity.Core.dll
+H:\My Work 31-3-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.AspNet.Identity.EntityFramework.dll
+H:\My Work 31-3-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.AspNet.Identity.Owin.dll
+H:\My Work 31-3-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+H:\My Work 31-3-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.dll
+H:\My Work 31-3-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Host.SystemWeb.dll
+H:\My Work 31-3-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Security.Cookies.dll
+H:\My Work 31-3-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Security.dll
+H:\My Work 31-3-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Security.Facebook.dll
+H:\My Work 31-3-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Security.Google.dll
+H:\My Work 31-3-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Security.MicrosoftAccount.dll
+H:\My Work 31-3-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Security.OAuth.dll
+H:\My Work 31-3-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Security.Twitter.dll
+H:\My Work 31-3-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Web.Infrastructure.dll
+H:\My Work 31-3-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Newtonsoft.Json.dll
+H:\My Work 31-3-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Owin.dll
+H:\My Work 31-3-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\System.Web.Helpers.dll
+H:\My Work 31-3-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\System.Web.Mvc.dll
+H:\My Work 31-3-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\System.Web.Optimization.dll
+H:\My Work 31-3-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\System.Web.Razor.dll
+H:\My Work 31-3-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\System.Web.WebPages.Deployment.dll
+H:\My Work 31-3-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\System.Web.WebPages.dll
+H:\My Work 31-3-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\System.Web.WebPages.Razor.dll
+H:\My Work 31-3-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\WebGrease.dll
+H:\My Work 31-3-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+H:\My Work 31-3-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\System.Web.Helpers.xml
+H:\My Work 31-3-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\System.Web.Mvc.xml
+H:\My Work 31-3-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\System.Web.Optimization.xml
+H:\My Work 31-3-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\System.Web.Razor.xml
+H:\My Work 31-3-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\System.Web.WebPages.xml
+H:\My Work 31-3-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\System.Web.WebPages.Deployment.xml
+H:\My Work 31-3-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\System.Web.WebPages.Razor.xml
+H:\My Work 31-3-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Antlr3.Runtime.pdb
+H:\My Work 31-3-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Newtonsoft.Json.xml
+H:\My Work 31-3-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\EntityFramework.xml
+H:\My Work 31-3-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\EntityFramework.SqlServer.xml
+H:\My Work 31-3-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.AspNet.Identity.Core.xml
+H:\My Work 31-3-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.AspNet.Identity.Owin.xml
+H:\My Work 31-3-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.AspNet.Identity.EntityFramework.xml
+H:\My Work 31-3-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.xml
+H:\My Work 31-3-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Host.SystemWeb.xml
+H:\My Work 31-3-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Security.xml
+H:\My Work 31-3-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Security.Facebook.xml
+H:\My Work 31-3-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Security.Cookies.xml
+H:\My Work 31-3-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Security.OAuth.xml
+H:\My Work 31-3-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Security.Google.xml
+H:\My Work 31-3-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Security.Twitter.xml
+H:\My Work 31-3-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Security.MicrosoftAccount.xml
+H:\My Work 31-3-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\obj\Debug\Medical_Services.Migrations.Reinit.resources
+H:\My Work 31-3-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\obj\Debug\Medical_Services.Migrations.Reinit1.resources
+H:\My Work 31-3-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\obj\Debug\Medical_Services.csproj.GenerateResource.Cache
+H:\My Work 31-3-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\obj\Debug\Medical Services.dll
+H:\My Work 31-3-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\obj\Debug\Medical Services.pdb
+H:\My Work 31-3-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\obj\Debug\Medical_Services.csprojResolveAssemblyReference.cache
+H:\My Work 1-4-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\roslyn\csc.exe
+H:\My Work 1-4-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+H:\My Work 1-4-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+H:\My Work 1-4-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\roslyn\Microsoft.CodeAnalysis.dll
+H:\My Work 1-4-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+H:\My Work 1-4-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\roslyn\Microsoft.CSharp.Core.targets
+H:\My Work 1-4-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\roslyn\Microsoft.VisualBasic.Core.targets
+H:\My Work 1-4-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\roslyn\System.Collections.Immutable.dll
+H:\My Work 1-4-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\roslyn\System.Reflection.Metadata.dll
+H:\My Work 1-4-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\roslyn\vbc.exe
+H:\My Work 1-4-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\roslyn\VBCSCompiler.exe
+H:\My Work 1-4-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\roslyn\VBCSCompiler.exe.config
+H:\My Work 1-4-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Medical Services.dll.config
+H:\My Work 1-4-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Medical Services.dll
+H:\My Work 1-4-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Medical Services.pdb
+H:\My Work 1-4-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Antlr3.Runtime.dll
+H:\My Work 1-4-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\EntityFramework.dll
+H:\My Work 1-4-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\EntityFramework.SqlServer.dll
+H:\My Work 1-4-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.AspNet.Identity.Core.dll
+H:\My Work 1-4-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.AspNet.Identity.EntityFramework.dll
+H:\My Work 1-4-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.AspNet.Identity.Owin.dll
+H:\My Work 1-4-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+H:\My Work 1-4-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.dll
+H:\My Work 1-4-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Host.SystemWeb.dll
+H:\My Work 1-4-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Security.Cookies.dll
+H:\My Work 1-4-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Security.dll
+H:\My Work 1-4-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Security.Facebook.dll
+H:\My Work 1-4-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Security.Google.dll
+H:\My Work 1-4-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Security.MicrosoftAccount.dll
+H:\My Work 1-4-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Security.OAuth.dll
+H:\My Work 1-4-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Security.Twitter.dll
+H:\My Work 1-4-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Web.Infrastructure.dll
+H:\My Work 1-4-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Newtonsoft.Json.dll
+H:\My Work 1-4-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Owin.dll
+H:\My Work 1-4-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\System.Web.Helpers.dll
+H:\My Work 1-4-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\System.Web.Mvc.dll
+H:\My Work 1-4-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\System.Web.Optimization.dll
+H:\My Work 1-4-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\System.Web.Razor.dll
+H:\My Work 1-4-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\System.Web.WebPages.Deployment.dll
+H:\My Work 1-4-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\System.Web.WebPages.dll
+H:\My Work 1-4-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\System.Web.WebPages.Razor.dll
+H:\My Work 1-4-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\WebGrease.dll
+H:\My Work 1-4-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+H:\My Work 1-4-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\System.Web.Helpers.xml
+H:\My Work 1-4-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\System.Web.Mvc.xml
+H:\My Work 1-4-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\System.Web.Optimization.xml
+H:\My Work 1-4-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\System.Web.Razor.xml
+H:\My Work 1-4-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\System.Web.WebPages.xml
+H:\My Work 1-4-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\System.Web.WebPages.Deployment.xml
+H:\My Work 1-4-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\System.Web.WebPages.Razor.xml
+H:\My Work 1-4-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Antlr3.Runtime.pdb
+H:\My Work 1-4-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Newtonsoft.Json.xml
+H:\My Work 1-4-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\EntityFramework.xml
+H:\My Work 1-4-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\EntityFramework.SqlServer.xml
+H:\My Work 1-4-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.AspNet.Identity.Core.xml
+H:\My Work 1-4-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.AspNet.Identity.Owin.xml
+H:\My Work 1-4-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.AspNet.Identity.EntityFramework.xml
+H:\My Work 1-4-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.xml
+H:\My Work 1-4-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Host.SystemWeb.xml
+H:\My Work 1-4-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Security.xml
+H:\My Work 1-4-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Security.Facebook.xml
+H:\My Work 1-4-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Security.Cookies.xml
+H:\My Work 1-4-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Security.OAuth.xml
+H:\My Work 1-4-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Security.Google.xml
+H:\My Work 1-4-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Security.Twitter.xml
+H:\My Work 1-4-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Security.MicrosoftAccount.xml
+H:\My Work 1-4-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\obj\Debug\Medical_Services.csprojResolveAssemblyReference.cache
+H:\My Work 1-4-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\obj\Debug\Medical_Services.Migrations.Reinit.resources
+H:\My Work 1-4-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\obj\Debug\Medical_Services.Migrations.Reinit1.resources
+H:\My Work 1-4-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\obj\Debug\Medical_Services.csproj.GenerateResource.Cache
+H:\My Work 1-4-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\obj\Debug\Medical Services.dll
+H:\My Work 1-4-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\obj\Debug\Medical Services.pdb
+C:\Users\HP\Desktop\My Work 1-4-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\roslyn\csc.exe
+C:\Users\HP\Desktop\My Work 1-4-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\HP\Desktop\My Work 1-4-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\HP\Desktop\My Work 1-4-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\HP\Desktop\My Work 1-4-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\HP\Desktop\My Work 1-4-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\HP\Desktop\My Work 1-4-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\HP\Desktop\My Work 1-4-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\HP\Desktop\My Work 1-4-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\HP\Desktop\My Work 1-4-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\roslyn\vbc.exe
+C:\Users\HP\Desktop\My Work 1-4-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\roslyn\VBCSCompiler.exe
+C:\Users\HP\Desktop\My Work 1-4-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\HP\Desktop\My Work 1-4-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Medical Services.dll.config
+C:\Users\HP\Desktop\My Work 1-4-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Medical Services.dll
+C:\Users\HP\Desktop\My Work 1-4-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Medical Services.pdb
+C:\Users\HP\Desktop\My Work 1-4-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Antlr3.Runtime.dll
+C:\Users\HP\Desktop\My Work 1-4-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\EntityFramework.dll
+C:\Users\HP\Desktop\My Work 1-4-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\EntityFramework.SqlServer.dll
+C:\Users\HP\Desktop\My Work 1-4-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.AspNet.Identity.Core.dll
+C:\Users\HP\Desktop\My Work 1-4-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.AspNet.Identity.EntityFramework.dll
+C:\Users\HP\Desktop\My Work 1-4-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.AspNet.Identity.Owin.dll
+C:\Users\HP\Desktop\My Work 1-4-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\HP\Desktop\My Work 1-4-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.dll
+C:\Users\HP\Desktop\My Work 1-4-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Host.SystemWeb.dll
+C:\Users\HP\Desktop\My Work 1-4-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Security.Cookies.dll
+C:\Users\HP\Desktop\My Work 1-4-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Security.dll
+C:\Users\HP\Desktop\My Work 1-4-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Security.Facebook.dll
+C:\Users\HP\Desktop\My Work 1-4-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Security.Google.dll
+C:\Users\HP\Desktop\My Work 1-4-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Security.MicrosoftAccount.dll
+C:\Users\HP\Desktop\My Work 1-4-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Security.OAuth.dll
+C:\Users\HP\Desktop\My Work 1-4-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Security.Twitter.dll
+C:\Users\HP\Desktop\My Work 1-4-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Web.Infrastructure.dll
+C:\Users\HP\Desktop\My Work 1-4-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Newtonsoft.Json.dll
+C:\Users\HP\Desktop\My Work 1-4-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Owin.dll
+C:\Users\HP\Desktop\My Work 1-4-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\System.Web.Helpers.dll
+C:\Users\HP\Desktop\My Work 1-4-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\System.Web.Mvc.dll
+C:\Users\HP\Desktop\My Work 1-4-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\System.Web.Optimization.dll
+C:\Users\HP\Desktop\My Work 1-4-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\System.Web.Razor.dll
+C:\Users\HP\Desktop\My Work 1-4-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\System.Web.WebPages.Deployment.dll
+C:\Users\HP\Desktop\My Work 1-4-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\System.Web.WebPages.dll
+C:\Users\HP\Desktop\My Work 1-4-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\System.Web.WebPages.Razor.dll
+C:\Users\HP\Desktop\My Work 1-4-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\WebGrease.dll
+C:\Users\HP\Desktop\My Work 1-4-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\HP\Desktop\My Work 1-4-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\System.Web.Helpers.xml
+C:\Users\HP\Desktop\My Work 1-4-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\System.Web.Mvc.xml
+C:\Users\HP\Desktop\My Work 1-4-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\System.Web.Optimization.xml
+C:\Users\HP\Desktop\My Work 1-4-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\System.Web.Razor.xml
+C:\Users\HP\Desktop\My Work 1-4-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\System.Web.WebPages.xml
+C:\Users\HP\Desktop\My Work 1-4-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\System.Web.WebPages.Deployment.xml
+C:\Users\HP\Desktop\My Work 1-4-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\System.Web.WebPages.Razor.xml
+C:\Users\HP\Desktop\My Work 1-4-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Antlr3.Runtime.pdb
+C:\Users\HP\Desktop\My Work 1-4-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Newtonsoft.Json.xml
+C:\Users\HP\Desktop\My Work 1-4-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\EntityFramework.xml
+C:\Users\HP\Desktop\My Work 1-4-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\EntityFramework.SqlServer.xml
+C:\Users\HP\Desktop\My Work 1-4-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.AspNet.Identity.Core.xml
+C:\Users\HP\Desktop\My Work 1-4-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.AspNet.Identity.Owin.xml
+C:\Users\HP\Desktop\My Work 1-4-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.AspNet.Identity.EntityFramework.xml
+C:\Users\HP\Desktop\My Work 1-4-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.xml
+C:\Users\HP\Desktop\My Work 1-4-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Host.SystemWeb.xml
+C:\Users\HP\Desktop\My Work 1-4-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Security.xml
+C:\Users\HP\Desktop\My Work 1-4-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Security.Facebook.xml
+C:\Users\HP\Desktop\My Work 1-4-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Security.Cookies.xml
+C:\Users\HP\Desktop\My Work 1-4-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Security.OAuth.xml
+C:\Users\HP\Desktop\My Work 1-4-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Security.Google.xml
+C:\Users\HP\Desktop\My Work 1-4-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Security.Twitter.xml
+C:\Users\HP\Desktop\My Work 1-4-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Security.MicrosoftAccount.xml
+C:\Users\HP\Desktop\My Work 1-4-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\obj\Debug\Medical_Services.csprojResolveAssemblyReference.cache
+C:\Users\HP\Desktop\My Work 1-4-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\obj\Debug\Medical_Services.Migrations.Reinit.resources
+C:\Users\HP\Desktop\My Work 1-4-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\obj\Debug\Medical_Services.Migrations.Reinit1.resources
+C:\Users\HP\Desktop\My Work 1-4-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\obj\Debug\Medical_Services.csproj.GenerateResource.Cache
+C:\Users\HP\Desktop\My Work 1-4-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\obj\Debug\Medical Services.dll
+C:\Users\HP\Desktop\My Work 1-4-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\obj\Debug\Medical Services.pdb
+H:\My Work 9-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\roslyn\csc.exe
+H:\My Work 9-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+H:\My Work 9-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+H:\My Work 9-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\roslyn\Microsoft.CodeAnalysis.dll
+H:\My Work 9-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+H:\My Work 9-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\roslyn\Microsoft.CSharp.Core.targets
+H:\My Work 9-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\roslyn\Microsoft.VisualBasic.Core.targets
+H:\My Work 9-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\roslyn\System.Collections.Immutable.dll
+H:\My Work 9-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\roslyn\System.Reflection.Metadata.dll
+H:\My Work 9-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\roslyn\vbc.exe
+H:\My Work 9-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\roslyn\VBCSCompiler.exe
+H:\My Work 9-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\roslyn\VBCSCompiler.exe.config
+H:\My Work 9-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Medical Services.dll.config
+H:\My Work 9-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Medical Services.dll
+H:\My Work 9-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Medical Services.pdb
+H:\My Work 9-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Antlr3.Runtime.dll
+H:\My Work 9-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\EntityFramework.dll
+H:\My Work 9-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\EntityFramework.SqlServer.dll
+H:\My Work 9-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.AspNet.Identity.Core.dll
+H:\My Work 9-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.AspNet.Identity.EntityFramework.dll
+H:\My Work 9-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.AspNet.Identity.Owin.dll
+H:\My Work 9-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+H:\My Work 9-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.dll
+H:\My Work 9-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Host.SystemWeb.dll
+H:\My Work 9-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Security.Cookies.dll
+H:\My Work 9-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Security.dll
+H:\My Work 9-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Security.Facebook.dll
+H:\My Work 9-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Security.Google.dll
+H:\My Work 9-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Security.MicrosoftAccount.dll
+H:\My Work 9-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Security.OAuth.dll
+H:\My Work 9-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Security.Twitter.dll
+H:\My Work 9-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Web.Infrastructure.dll
+H:\My Work 9-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Newtonsoft.Json.dll
+H:\My Work 9-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Owin.dll
+H:\My Work 9-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\System.Web.Helpers.dll
+H:\My Work 9-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\System.Web.Mvc.dll
+H:\My Work 9-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\System.Web.Optimization.dll
+H:\My Work 9-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\System.Web.Razor.dll
+H:\My Work 9-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\System.Web.WebPages.Deployment.dll
+H:\My Work 9-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\System.Web.WebPages.dll
+H:\My Work 9-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\System.Web.WebPages.Razor.dll
+H:\My Work 9-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\WebGrease.dll
+H:\My Work 9-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+H:\My Work 9-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\System.Web.Helpers.xml
+H:\My Work 9-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\System.Web.Mvc.xml
+H:\My Work 9-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\System.Web.Optimization.xml
+H:\My Work 9-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\System.Web.Razor.xml
+H:\My Work 9-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\System.Web.WebPages.xml
+H:\My Work 9-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\System.Web.WebPages.Deployment.xml
+H:\My Work 9-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\System.Web.WebPages.Razor.xml
+H:\My Work 9-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Antlr3.Runtime.pdb
+H:\My Work 9-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Newtonsoft.Json.xml
+H:\My Work 9-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\EntityFramework.xml
+H:\My Work 9-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\EntityFramework.SqlServer.xml
+H:\My Work 9-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.AspNet.Identity.Core.xml
+H:\My Work 9-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.AspNet.Identity.Owin.xml
+H:\My Work 9-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.AspNet.Identity.EntityFramework.xml
+H:\My Work 9-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.xml
+H:\My Work 9-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Host.SystemWeb.xml
+H:\My Work 9-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Security.xml
+H:\My Work 9-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Security.Facebook.xml
+H:\My Work 9-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Security.Cookies.xml
+H:\My Work 9-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Security.OAuth.xml
+H:\My Work 9-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Security.Google.xml
+H:\My Work 9-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Security.Twitter.xml
+H:\My Work 9-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Security.MicrosoftAccount.xml
+H:\My Work 9-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\obj\Debug\Medical_Services.csprojResolveAssemblyReference.cache
+H:\My Work 9-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\obj\Debug\Medical_Services.Migrations.Reinit.resources
+H:\My Work 9-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\obj\Debug\Medical_Services.Migrations.Reinit1.resources
+H:\My Work 9-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\obj\Debug\Medical_Services.csproj.GenerateResource.Cache
+H:\My Work 9-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\obj\Debug\Medical Services.dll
+H:\My Work 9-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\obj\Debug\Medical Services.pdb
+H:\My Work 10-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\roslyn\csc.exe
+H:\My Work 10-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+H:\My Work 10-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+H:\My Work 10-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\roslyn\Microsoft.CodeAnalysis.dll
+H:\My Work 10-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+H:\My Work 10-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\roslyn\Microsoft.CSharp.Core.targets
+H:\My Work 10-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\roslyn\Microsoft.VisualBasic.Core.targets
+H:\My Work 10-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\roslyn\System.Collections.Immutable.dll
+H:\My Work 10-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\roslyn\System.Reflection.Metadata.dll
+H:\My Work 10-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\roslyn\vbc.exe
+H:\My Work 10-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\roslyn\VBCSCompiler.exe
+H:\My Work 10-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\roslyn\VBCSCompiler.exe.config
+H:\My Work 10-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Medical Services.dll.config
+H:\My Work 10-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Medical Services.dll
+H:\My Work 10-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Medical Services.pdb
+H:\My Work 10-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Antlr3.Runtime.dll
+H:\My Work 10-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\EntityFramework.dll
+H:\My Work 10-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\EntityFramework.SqlServer.dll
+H:\My Work 10-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.AspNet.Identity.Core.dll
+H:\My Work 10-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.AspNet.Identity.EntityFramework.dll
+H:\My Work 10-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.AspNet.Identity.Owin.dll
+H:\My Work 10-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+H:\My Work 10-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.dll
+H:\My Work 10-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Host.SystemWeb.dll
+H:\My Work 10-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Security.Cookies.dll
+H:\My Work 10-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Security.dll
+H:\My Work 10-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Security.Facebook.dll
+H:\My Work 10-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Security.Google.dll
+H:\My Work 10-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Security.MicrosoftAccount.dll
+H:\My Work 10-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Security.OAuth.dll
+H:\My Work 10-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Security.Twitter.dll
+H:\My Work 10-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Web.Infrastructure.dll
+H:\My Work 10-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Newtonsoft.Json.dll
+H:\My Work 10-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Owin.dll
+H:\My Work 10-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\System.Web.Helpers.dll
+H:\My Work 10-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\System.Web.Mvc.dll
+H:\My Work 10-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\System.Web.Optimization.dll
+H:\My Work 10-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\System.Web.Razor.dll
+H:\My Work 10-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\System.Web.WebPages.Deployment.dll
+H:\My Work 10-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\System.Web.WebPages.dll
+H:\My Work 10-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\System.Web.WebPages.Razor.dll
+H:\My Work 10-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\WebGrease.dll
+H:\My Work 10-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+H:\My Work 10-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\System.Web.Helpers.xml
+H:\My Work 10-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\System.Web.Mvc.xml
+H:\My Work 10-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\System.Web.Optimization.xml
+H:\My Work 10-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\System.Web.Razor.xml
+H:\My Work 10-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\System.Web.WebPages.xml
+H:\My Work 10-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\System.Web.WebPages.Deployment.xml
+H:\My Work 10-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\System.Web.WebPages.Razor.xml
+H:\My Work 10-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Antlr3.Runtime.pdb
+H:\My Work 10-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Newtonsoft.Json.xml
+H:\My Work 10-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\EntityFramework.xml
+H:\My Work 10-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\EntityFramework.SqlServer.xml
+H:\My Work 10-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.AspNet.Identity.Core.xml
+H:\My Work 10-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.AspNet.Identity.Owin.xml
+H:\My Work 10-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.AspNet.Identity.EntityFramework.xml
+H:\My Work 10-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.xml
+H:\My Work 10-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Host.SystemWeb.xml
+H:\My Work 10-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Security.xml
+H:\My Work 10-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Security.Facebook.xml
+H:\My Work 10-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Security.Cookies.xml
+H:\My Work 10-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Security.OAuth.xml
+H:\My Work 10-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Security.Google.xml
+H:\My Work 10-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Security.Twitter.xml
+H:\My Work 10-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Security.MicrosoftAccount.xml
+H:\My Work 10-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\obj\Debug\Medical_Services.Migrations.Reinit.resources
+H:\My Work 10-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\obj\Debug\Medical_Services.Migrations.Reinit1.resources
+H:\My Work 10-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\obj\Debug\Medical_Services.csproj.GenerateResource.Cache
+H:\My Work 10-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\obj\Debug\Medical Services.dll
+H:\My Work 10-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\obj\Debug\Medical Services.pdb
+H:\My Work 10-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\obj\Debug\Medical_Services.csprojResolveAssemblyReference.cache
+C:\Users\User\Desktop\My Work 13-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\roslyn\csc.exe
+C:\Users\User\Desktop\My Work 13-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\User\Desktop\My Work 13-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\User\Desktop\My Work 13-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\User\Desktop\My Work 13-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\User\Desktop\My Work 13-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\User\Desktop\My Work 13-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\User\Desktop\My Work 13-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\User\Desktop\My Work 13-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\User\Desktop\My Work 13-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\roslyn\vbc.exe
+C:\Users\User\Desktop\My Work 13-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\roslyn\VBCSCompiler.exe
+C:\Users\User\Desktop\My Work 13-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\User\Desktop\My Work 13-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Medical Services.dll.config
+C:\Users\User\Desktop\My Work 13-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Medical Services.dll
+C:\Users\User\Desktop\My Work 13-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Medical Services.pdb
+C:\Users\User\Desktop\My Work 13-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Antlr3.Runtime.dll
+C:\Users\User\Desktop\My Work 13-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\EntityFramework.dll
+C:\Users\User\Desktop\My Work 13-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\EntityFramework.SqlServer.dll
+C:\Users\User\Desktop\My Work 13-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.AspNet.Identity.Core.dll
+C:\Users\User\Desktop\My Work 13-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.AspNet.Identity.EntityFramework.dll
+C:\Users\User\Desktop\My Work 13-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.AspNet.Identity.Owin.dll
+C:\Users\User\Desktop\My Work 13-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\User\Desktop\My Work 13-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.dll
+C:\Users\User\Desktop\My Work 13-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Host.SystemWeb.dll
+C:\Users\User\Desktop\My Work 13-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Security.Cookies.dll
+C:\Users\User\Desktop\My Work 13-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Security.dll
+C:\Users\User\Desktop\My Work 13-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Security.Facebook.dll
+C:\Users\User\Desktop\My Work 13-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Security.Google.dll
+C:\Users\User\Desktop\My Work 13-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Security.MicrosoftAccount.dll
+C:\Users\User\Desktop\My Work 13-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Security.OAuth.dll
+C:\Users\User\Desktop\My Work 13-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Security.Twitter.dll
+C:\Users\User\Desktop\My Work 13-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Web.Infrastructure.dll
+C:\Users\User\Desktop\My Work 13-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Newtonsoft.Json.dll
+C:\Users\User\Desktop\My Work 13-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Owin.dll
+C:\Users\User\Desktop\My Work 13-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\System.Web.Helpers.dll
+C:\Users\User\Desktop\My Work 13-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\System.Web.Mvc.dll
+C:\Users\User\Desktop\My Work 13-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\System.Web.Optimization.dll
+C:\Users\User\Desktop\My Work 13-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\System.Web.Razor.dll
+C:\Users\User\Desktop\My Work 13-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\System.Web.WebPages.Deployment.dll
+C:\Users\User\Desktop\My Work 13-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\System.Web.WebPages.dll
+C:\Users\User\Desktop\My Work 13-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\System.Web.WebPages.Razor.dll
+C:\Users\User\Desktop\My Work 13-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\WebGrease.dll
+C:\Users\User\Desktop\My Work 13-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\User\Desktop\My Work 13-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\System.Web.Helpers.xml
+C:\Users\User\Desktop\My Work 13-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\System.Web.Mvc.xml
+C:\Users\User\Desktop\My Work 13-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\System.Web.Optimization.xml
+C:\Users\User\Desktop\My Work 13-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\System.Web.Razor.xml
+C:\Users\User\Desktop\My Work 13-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\System.Web.WebPages.xml
+C:\Users\User\Desktop\My Work 13-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\System.Web.WebPages.Deployment.xml
+C:\Users\User\Desktop\My Work 13-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\System.Web.WebPages.Razor.xml
+C:\Users\User\Desktop\My Work 13-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Antlr3.Runtime.pdb
+C:\Users\User\Desktop\My Work 13-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Newtonsoft.Json.xml
+C:\Users\User\Desktop\My Work 13-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\EntityFramework.xml
+C:\Users\User\Desktop\My Work 13-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\EntityFramework.SqlServer.xml
+C:\Users\User\Desktop\My Work 13-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.AspNet.Identity.Core.xml
+C:\Users\User\Desktop\My Work 13-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.AspNet.Identity.Owin.xml
+C:\Users\User\Desktop\My Work 13-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.AspNet.Identity.EntityFramework.xml
+C:\Users\User\Desktop\My Work 13-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.xml
+C:\Users\User\Desktop\My Work 13-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Host.SystemWeb.xml
+C:\Users\User\Desktop\My Work 13-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Security.xml
+C:\Users\User\Desktop\My Work 13-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Security.Facebook.xml
+C:\Users\User\Desktop\My Work 13-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Security.Cookies.xml
+C:\Users\User\Desktop\My Work 13-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Security.OAuth.xml
+C:\Users\User\Desktop\My Work 13-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Security.Google.xml
+C:\Users\User\Desktop\My Work 13-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Security.Twitter.xml
+C:\Users\User\Desktop\My Work 13-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Security.MicrosoftAccount.xml
+C:\Users\User\Desktop\My Work 13-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\obj\Debug\Medical_Services.Migrations.Reinit.resources
+C:\Users\User\Desktop\My Work 13-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\obj\Debug\Medical_Services.Migrations.Reinit1.resources
+C:\Users\User\Desktop\My Work 13-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\obj\Debug\Medical_Services.Migrations.Applyforblooddonation.resources
+C:\Users\User\Desktop\My Work 13-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\obj\Debug\Medical_Services.csproj.GenerateResource.Cache
+C:\Users\User\Desktop\My Work 13-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\obj\Debug\Medical Services.dll
+C:\Users\User\Desktop\My Work 13-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\obj\Debug\Medical Services.pdb
+C:\Users\User\Desktop\My Work 13-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\obj\Debug\Medical_Services.Migrations.mailbox.resources
+C:\Users\User\Desktop\My Work 13-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\obj\Debug\Medical_Services.Migrations.applyforbloodrequest.resources
+C:\Users\User\Desktop\My Work 13-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\obj\Debug\Medical_Services.Migrations.applyformedicinerequest.resources
+C:\Users\User\Desktop\My Work 13-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\obj\Debug\Medical_Services.Migrations.applyformedicinesupply1.resources
+C:\Users\User\Desktop\My Work 13-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\PagedList.dll
+C:\Users\User\Desktop\My Work 13-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\PagedList.Mvc.dll
+C:\Users\User\Desktop\My Work 13-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\PagedList.xml
+C:\Users\User\Desktop\My Work 13-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\PagedList.Mvc.xml
+C:\Users\User\Desktop\My Work 13-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\obj\Debug\Medical_Services.Migrations.Add.resources
+C:\Users\User\Desktop\My Work 13-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\obj\Debug\Medical_Services.Migrations.Adddata.resources
+C:\Users\User\Desktop\My Work 13-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\obj\Debug\Medical_Services.Migrations.Add1.resources
+C:\Users\User\Desktop\My Work 13-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\obj\Debug\Medical_Services.csprojResolveAssemblyReference.cache
+C:\Users\User\Desktop\flash\My Work 18-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\roslyn\csc.exe
+C:\Users\User\Desktop\flash\My Work 18-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\User\Desktop\flash\My Work 18-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\User\Desktop\flash\My Work 18-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\User\Desktop\flash\My Work 18-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\User\Desktop\flash\My Work 18-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\User\Desktop\flash\My Work 18-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\User\Desktop\flash\My Work 18-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\User\Desktop\flash\My Work 18-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\User\Desktop\flash\My Work 18-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\roslyn\vbc.exe
+C:\Users\User\Desktop\flash\My Work 18-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\roslyn\VBCSCompiler.exe
+C:\Users\User\Desktop\flash\My Work 18-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\User\Desktop\flash\My Work 18-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Medical Services.dll.config
+C:\Users\User\Desktop\flash\My Work 18-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Medical Services.dll
+C:\Users\User\Desktop\flash\My Work 18-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Medical Services.pdb
+C:\Users\User\Desktop\flash\My Work 18-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Antlr3.Runtime.dll
+C:\Users\User\Desktop\flash\My Work 18-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\EntityFramework.dll
+C:\Users\User\Desktop\flash\My Work 18-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\EntityFramework.SqlServer.dll
+C:\Users\User\Desktop\flash\My Work 18-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.AspNet.Identity.Core.dll
+C:\Users\User\Desktop\flash\My Work 18-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.AspNet.Identity.EntityFramework.dll
+C:\Users\User\Desktop\flash\My Work 18-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.AspNet.Identity.Owin.dll
+C:\Users\User\Desktop\flash\My Work 18-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.dll
+C:\Users\User\Desktop\flash\My Work 18-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Host.SystemWeb.dll
+C:\Users\User\Desktop\flash\My Work 18-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Security.Cookies.dll
+C:\Users\User\Desktop\flash\My Work 18-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Security.dll
+C:\Users\User\Desktop\flash\My Work 18-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Security.Facebook.dll
+C:\Users\User\Desktop\flash\My Work 18-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Security.Google.dll
+C:\Users\User\Desktop\flash\My Work 18-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Security.MicrosoftAccount.dll
+C:\Users\User\Desktop\flash\My Work 18-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Security.OAuth.dll
+C:\Users\User\Desktop\flash\My Work 18-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Security.Twitter.dll
+C:\Users\User\Desktop\flash\My Work 18-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Web.Infrastructure.dll
+C:\Users\User\Desktop\flash\My Work 18-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Newtonsoft.Json.dll
+C:\Users\User\Desktop\flash\My Work 18-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Owin.dll
+C:\Users\User\Desktop\flash\My Work 18-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\PagedList.dll
+C:\Users\User\Desktop\flash\My Work 18-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\PagedList.Mvc.dll
+C:\Users\User\Desktop\flash\My Work 18-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\System.Web.Helpers.dll
+C:\Users\User\Desktop\flash\My Work 18-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\System.Web.Mvc.dll
+C:\Users\User\Desktop\flash\My Work 18-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\System.Web.Optimization.dll
+C:\Users\User\Desktop\flash\My Work 18-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\System.Web.Razor.dll
+C:\Users\User\Desktop\flash\My Work 18-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\System.Web.WebPages.Deployment.dll
+C:\Users\User\Desktop\flash\My Work 18-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\System.Web.WebPages.dll
+C:\Users\User\Desktop\flash\My Work 18-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\System.Web.WebPages.Razor.dll
+C:\Users\User\Desktop\flash\My Work 18-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\WebGrease.dll
+C:\Users\User\Desktop\flash\My Work 18-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\User\Desktop\flash\My Work 18-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\PagedList.xml
+C:\Users\User\Desktop\flash\My Work 18-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\PagedList.Mvc.xml
+C:\Users\User\Desktop\flash\My Work 18-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\System.Web.Helpers.xml
+C:\Users\User\Desktop\flash\My Work 18-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\System.Web.Mvc.xml
+C:\Users\User\Desktop\flash\My Work 18-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\System.Web.Optimization.xml
+C:\Users\User\Desktop\flash\My Work 18-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\System.Web.Razor.xml
+C:\Users\User\Desktop\flash\My Work 18-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\System.Web.WebPages.xml
+C:\Users\User\Desktop\flash\My Work 18-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\System.Web.WebPages.Deployment.xml
+C:\Users\User\Desktop\flash\My Work 18-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\System.Web.WebPages.Razor.xml
+C:\Users\User\Desktop\flash\My Work 18-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Antlr3.Runtime.pdb
+C:\Users\User\Desktop\flash\My Work 18-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Newtonsoft.Json.xml
+C:\Users\User\Desktop\flash\My Work 18-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\EntityFramework.xml
+C:\Users\User\Desktop\flash\My Work 18-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\EntityFramework.SqlServer.xml
+C:\Users\User\Desktop\flash\My Work 18-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.AspNet.Identity.Core.xml
+C:\Users\User\Desktop\flash\My Work 18-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.AspNet.Identity.Owin.xml
+C:\Users\User\Desktop\flash\My Work 18-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.AspNet.Identity.EntityFramework.xml
+C:\Users\User\Desktop\flash\My Work 18-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.xml
+C:\Users\User\Desktop\flash\My Work 18-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Host.SystemWeb.xml
+C:\Users\User\Desktop\flash\My Work 18-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Security.xml
+C:\Users\User\Desktop\flash\My Work 18-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Security.Facebook.xml
+C:\Users\User\Desktop\flash\My Work 18-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Security.Cookies.xml
+C:\Users\User\Desktop\flash\My Work 18-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Security.OAuth.xml
+C:\Users\User\Desktop\flash\My Work 18-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Security.Google.xml
+C:\Users\User\Desktop\flash\My Work 18-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Security.Twitter.xml
+C:\Users\User\Desktop\flash\My Work 18-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Security.MicrosoftAccount.xml
+C:\Users\User\Desktop\flash\My Work 18-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\obj\Debug\Medical_Services.csprojResolveAssemblyReference.cache
+C:\Users\User\Desktop\flash\My Work 18-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\obj\Debug\Medical_Services.Migrations.Reinit.resources
+C:\Users\User\Desktop\flash\My Work 18-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\obj\Debug\Medical_Services.Migrations.Reinit1.resources
+C:\Users\User\Desktop\flash\My Work 18-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\obj\Debug\Medical_Services.Migrations.Applyforblooddonation.resources
+C:\Users\User\Desktop\flash\My Work 18-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\obj\Debug\Medical_Services.Migrations.mailbox.resources
+C:\Users\User\Desktop\flash\My Work 18-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\obj\Debug\Medical_Services.Migrations.applyforbloodrequest.resources
+C:\Users\User\Desktop\flash\My Work 18-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\obj\Debug\Medical_Services.Migrations.applyformedicinerequest.resources
+C:\Users\User\Desktop\flash\My Work 18-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\obj\Debug\Medical_Services.Migrations.applyformedicinesupply1.resources
+C:\Users\User\Desktop\flash\My Work 18-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\obj\Debug\Medical_Services.Migrations.Add.resources
+C:\Users\User\Desktop\flash\My Work 18-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\obj\Debug\Medical_Services.Migrations.Adddata.resources
+C:\Users\User\Desktop\flash\My Work 18-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\obj\Debug\Medical_Services.Migrations.Add1.resources
+C:\Users\User\Desktop\flash\My Work 18-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\obj\Debug\Medical_Services.csproj.GenerateResource.Cache
+C:\Users\User\Desktop\flash\My Work 18-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\obj\Debug\Medical Services.dll
+C:\Users\User\Desktop\flash\My Work 18-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\obj\Debug\Medical Services.pdb
+C:\Users\User\Desktop\My Work 20-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\roslyn\csc.exe
+C:\Users\User\Desktop\My Work 20-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\User\Desktop\My Work 20-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\User\Desktop\My Work 20-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\User\Desktop\My Work 20-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\User\Desktop\My Work 20-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\User\Desktop\My Work 20-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\User\Desktop\My Work 20-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\User\Desktop\My Work 20-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\User\Desktop\My Work 20-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\roslyn\vbc.exe
+C:\Users\User\Desktop\My Work 20-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\roslyn\VBCSCompiler.exe
+C:\Users\User\Desktop\My Work 20-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\User\Desktop\My Work 20-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Medical Services.dll.config
+C:\Users\User\Desktop\My Work 20-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Medical Services.dll
+C:\Users\User\Desktop\My Work 20-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Medical Services.pdb
+C:\Users\User\Desktop\My Work 20-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Antlr3.Runtime.dll
+C:\Users\User\Desktop\My Work 20-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\EntityFramework.dll
+C:\Users\User\Desktop\My Work 20-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\EntityFramework.SqlServer.dll
+C:\Users\User\Desktop\My Work 20-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.AspNet.Identity.Core.dll
+C:\Users\User\Desktop\My Work 20-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.AspNet.Identity.EntityFramework.dll
+C:\Users\User\Desktop\My Work 20-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.AspNet.Identity.Owin.dll
+C:\Users\User\Desktop\My Work 20-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\User\Desktop\My Work 20-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.dll
+C:\Users\User\Desktop\My Work 20-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Host.SystemWeb.dll
+C:\Users\User\Desktop\My Work 20-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Security.Cookies.dll
+C:\Users\User\Desktop\My Work 20-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Security.dll
+C:\Users\User\Desktop\My Work 20-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Security.Facebook.dll
+C:\Users\User\Desktop\My Work 20-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Security.Google.dll
+C:\Users\User\Desktop\My Work 20-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Security.MicrosoftAccount.dll
+C:\Users\User\Desktop\My Work 20-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Security.OAuth.dll
+C:\Users\User\Desktop\My Work 20-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Security.Twitter.dll
+C:\Users\User\Desktop\My Work 20-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Web.Infrastructure.dll
+C:\Users\User\Desktop\My Work 20-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Newtonsoft.Json.dll
+C:\Users\User\Desktop\My Work 20-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Owin.dll
+C:\Users\User\Desktop\My Work 20-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\PagedList.dll
+C:\Users\User\Desktop\My Work 20-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\PagedList.Mvc.dll
+C:\Users\User\Desktop\My Work 20-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\System.Web.Helpers.dll
+C:\Users\User\Desktop\My Work 20-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\System.Web.Mvc.dll
+C:\Users\User\Desktop\My Work 20-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\System.Web.Optimization.dll
+C:\Users\User\Desktop\My Work 20-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\System.Web.Razor.dll
+C:\Users\User\Desktop\My Work 20-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\System.Web.WebPages.Deployment.dll
+C:\Users\User\Desktop\My Work 20-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\System.Web.WebPages.dll
+C:\Users\User\Desktop\My Work 20-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\System.Web.WebPages.Razor.dll
+C:\Users\User\Desktop\My Work 20-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\WebGrease.dll
+C:\Users\User\Desktop\My Work 20-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\User\Desktop\My Work 20-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\PagedList.xml
+C:\Users\User\Desktop\My Work 20-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\PagedList.Mvc.xml
+C:\Users\User\Desktop\My Work 20-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\System.Web.Helpers.xml
+C:\Users\User\Desktop\My Work 20-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\System.Web.Mvc.xml
+C:\Users\User\Desktop\My Work 20-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\System.Web.Optimization.xml
+C:\Users\User\Desktop\My Work 20-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\System.Web.Razor.xml
+C:\Users\User\Desktop\My Work 20-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\System.Web.WebPages.xml
+C:\Users\User\Desktop\My Work 20-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\System.Web.WebPages.Deployment.xml
+C:\Users\User\Desktop\My Work 20-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\System.Web.WebPages.Razor.xml
+C:\Users\User\Desktop\My Work 20-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Antlr3.Runtime.pdb
+C:\Users\User\Desktop\My Work 20-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Newtonsoft.Json.xml
+C:\Users\User\Desktop\My Work 20-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\EntityFramework.xml
+C:\Users\User\Desktop\My Work 20-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\EntityFramework.SqlServer.xml
+C:\Users\User\Desktop\My Work 20-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.AspNet.Identity.Core.xml
+C:\Users\User\Desktop\My Work 20-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.AspNet.Identity.Owin.xml
+C:\Users\User\Desktop\My Work 20-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.AspNet.Identity.EntityFramework.xml
+C:\Users\User\Desktop\My Work 20-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.xml
+C:\Users\User\Desktop\My Work 20-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Host.SystemWeb.xml
+C:\Users\User\Desktop\My Work 20-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Security.xml
+C:\Users\User\Desktop\My Work 20-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Security.Facebook.xml
+C:\Users\User\Desktop\My Work 20-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Security.Cookies.xml
+C:\Users\User\Desktop\My Work 20-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Security.OAuth.xml
+C:\Users\User\Desktop\My Work 20-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Security.Google.xml
+C:\Users\User\Desktop\My Work 20-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Security.Twitter.xml
+C:\Users\User\Desktop\My Work 20-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Security.MicrosoftAccount.xml
+C:\Users\User\Desktop\My Work 20-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\obj\Debug\Medical_Services.csprojResolveAssemblyReference.cache
+C:\Users\User\Desktop\My Work 20-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\obj\Debug\Medical_Services.Migrations.Reinit.resources
+C:\Users\User\Desktop\My Work 20-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\obj\Debug\Medical_Services.Migrations.Reinit1.resources
+C:\Users\User\Desktop\My Work 20-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\obj\Debug\Medical_Services.Migrations.Applyforblooddonation.resources
+C:\Users\User\Desktop\My Work 20-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\obj\Debug\Medical_Services.Migrations.mailbox.resources
+C:\Users\User\Desktop\My Work 20-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\obj\Debug\Medical_Services.Migrations.applyforbloodrequest.resources
+C:\Users\User\Desktop\My Work 20-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\obj\Debug\Medical_Services.Migrations.applyformedicinerequest.resources
+C:\Users\User\Desktop\My Work 20-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\obj\Debug\Medical_Services.Migrations.applyformedicinesupply1.resources
+C:\Users\User\Desktop\My Work 20-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\obj\Debug\Medical_Services.Migrations.Add.resources
+C:\Users\User\Desktop\My Work 20-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\obj\Debug\Medical_Services.Migrations.Adddata.resources
+C:\Users\User\Desktop\My Work 20-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\obj\Debug\Medical_Services.Migrations.Add1.resources
+C:\Users\User\Desktop\My Work 20-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\obj\Debug\Medical_Services.csproj.GenerateResource.Cache
+C:\Users\User\Desktop\My Work 20-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\obj\Debug\Medical Services.dll
+C:\Users\User\Desktop\My Work 20-5-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\obj\Debug\Medical Services.pdb
+H:\My Work 8-6-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\roslyn\csc.exe
+H:\My Work 8-6-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+H:\My Work 8-6-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+H:\My Work 8-6-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\roslyn\Microsoft.CodeAnalysis.dll
+H:\My Work 8-6-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+H:\My Work 8-6-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\roslyn\Microsoft.CSharp.Core.targets
+H:\My Work 8-6-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\roslyn\Microsoft.VisualBasic.Core.targets
+H:\My Work 8-6-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\roslyn\System.Collections.Immutable.dll
+H:\My Work 8-6-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\roslyn\System.Reflection.Metadata.dll
+H:\My Work 8-6-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\roslyn\vbc.exe
+H:\My Work 8-6-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\roslyn\VBCSCompiler.exe
+H:\My Work 8-6-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\roslyn\VBCSCompiler.exe.config
+H:\My Work 8-6-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Medical Services.dll.config
+H:\My Work 8-6-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Medical Services.dll
+H:\My Work 8-6-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Medical Services.pdb
+H:\My Work 8-6-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Antlr3.Runtime.dll
+H:\My Work 8-6-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\EntityFramework.dll
+H:\My Work 8-6-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\EntityFramework.SqlServer.dll
+H:\My Work 8-6-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.AspNet.Identity.Core.dll
+H:\My Work 8-6-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.AspNet.Identity.EntityFramework.dll
+H:\My Work 8-6-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.AspNet.Identity.Owin.dll
+H:\My Work 8-6-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+H:\My Work 8-6-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.dll
+H:\My Work 8-6-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Host.SystemWeb.dll
+H:\My Work 8-6-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Security.Cookies.dll
+H:\My Work 8-6-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Security.dll
+H:\My Work 8-6-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Security.Facebook.dll
+H:\My Work 8-6-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Security.Google.dll
+H:\My Work 8-6-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Security.MicrosoftAccount.dll
+H:\My Work 8-6-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Security.OAuth.dll
+H:\My Work 8-6-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Security.Twitter.dll
+H:\My Work 8-6-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Web.Infrastructure.dll
+H:\My Work 8-6-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Newtonsoft.Json.dll
+H:\My Work 8-6-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Owin.dll
+H:\My Work 8-6-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\PagedList.dll
+H:\My Work 8-6-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\PagedList.Mvc.dll
+H:\My Work 8-6-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\System.Web.Helpers.dll
+H:\My Work 8-6-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\System.Web.Mvc.dll
+H:\My Work 8-6-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\System.Web.Optimization.dll
+H:\My Work 8-6-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\System.Web.Razor.dll
+H:\My Work 8-6-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\System.Web.WebPages.Deployment.dll
+H:\My Work 8-6-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\System.Web.WebPages.dll
+H:\My Work 8-6-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\System.Web.WebPages.Razor.dll
+H:\My Work 8-6-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\WebGrease.dll
+H:\My Work 8-6-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+H:\My Work 8-6-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\PagedList.xml
+H:\My Work 8-6-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\PagedList.Mvc.xml
+H:\My Work 8-6-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\System.Web.Helpers.xml
+H:\My Work 8-6-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\System.Web.Mvc.xml
+H:\My Work 8-6-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\System.Web.Optimization.xml
+H:\My Work 8-6-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\System.Web.Razor.xml
+H:\My Work 8-6-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\System.Web.WebPages.xml
+H:\My Work 8-6-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\System.Web.WebPages.Deployment.xml
+H:\My Work 8-6-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\System.Web.WebPages.Razor.xml
+H:\My Work 8-6-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Antlr3.Runtime.pdb
+H:\My Work 8-6-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Newtonsoft.Json.xml
+H:\My Work 8-6-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\EntityFramework.xml
+H:\My Work 8-6-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\EntityFramework.SqlServer.xml
+H:\My Work 8-6-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.AspNet.Identity.Core.xml
+H:\My Work 8-6-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.AspNet.Identity.Owin.xml
+H:\My Work 8-6-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.AspNet.Identity.EntityFramework.xml
+H:\My Work 8-6-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.xml
+H:\My Work 8-6-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Host.SystemWeb.xml
+H:\My Work 8-6-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Security.xml
+H:\My Work 8-6-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Security.Facebook.xml
+H:\My Work 8-6-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Security.Cookies.xml
+H:\My Work 8-6-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Security.OAuth.xml
+H:\My Work 8-6-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Security.Google.xml
+H:\My Work 8-6-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Security.Twitter.xml
+H:\My Work 8-6-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Security.MicrosoftAccount.xml
+H:\My Work 8-6-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\obj\Debug\Medical_Services.csprojResolveAssemblyReference.cache
+H:\My Work 8-6-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\obj\Debug\Medical_Services.Migrations.Reinit.resources
+H:\My Work 8-6-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\obj\Debug\Medical_Services.Migrations.Reinit1.resources
+H:\My Work 8-6-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\obj\Debug\Medical_Services.Migrations.Applyforblooddonation.resources
+H:\My Work 8-6-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\obj\Debug\Medical_Services.Migrations.mailbox.resources
+H:\My Work 8-6-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\obj\Debug\Medical_Services.Migrations.applyforbloodrequest.resources
+H:\My Work 8-6-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\obj\Debug\Medical_Services.Migrations.applyformedicinerequest.resources
+H:\My Work 8-6-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\obj\Debug\Medical_Services.Migrations.applyformedicinesupply1.resources
+H:\My Work 8-6-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\obj\Debug\Medical_Services.Migrations.Add.resources
+H:\My Work 8-6-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\obj\Debug\Medical_Services.Migrations.Adddata.resources
+H:\My Work 8-6-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\obj\Debug\Medical_Services.Migrations.Add1.resources
+H:\My Work 8-6-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\obj\Debug\Medical_Services.csproj.GenerateResource.Cache
+H:\My Work 8-6-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\obj\Debug\Medical Services.dll
+H:\My Work 8-6-2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\obj\Debug\Medical Services.pdb
+H:\My Work 2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\roslyn\csc.exe
+H:\My Work 2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+H:\My Work 2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+H:\My Work 2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\roslyn\Microsoft.CodeAnalysis.dll
+H:\My Work 2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+H:\My Work 2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\roslyn\Microsoft.CSharp.Core.targets
+H:\My Work 2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\roslyn\Microsoft.VisualBasic.Core.targets
+H:\My Work 2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\roslyn\System.Collections.Immutable.dll
+H:\My Work 2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\roslyn\System.Reflection.Metadata.dll
+H:\My Work 2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\roslyn\vbc.exe
+H:\My Work 2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\roslyn\VBCSCompiler.exe
+H:\My Work 2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\roslyn\VBCSCompiler.exe.config
+H:\My Work 2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Medical Services.dll.config
+H:\My Work 2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Medical Services.dll
+H:\My Work 2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Medical Services.pdb
+H:\My Work 2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Antlr3.Runtime.dll
+H:\My Work 2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\EntityFramework.dll
+H:\My Work 2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\EntityFramework.SqlServer.dll
+H:\My Work 2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.AspNet.Identity.Core.dll
+H:\My Work 2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.AspNet.Identity.EntityFramework.dll
+H:\My Work 2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.AspNet.Identity.Owin.dll
+H:\My Work 2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+H:\My Work 2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.dll
+H:\My Work 2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Host.SystemWeb.dll
+H:\My Work 2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Security.Cookies.dll
+H:\My Work 2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Security.dll
+H:\My Work 2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Security.Facebook.dll
+H:\My Work 2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Security.Google.dll
+H:\My Work 2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Security.MicrosoftAccount.dll
+H:\My Work 2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Security.OAuth.dll
+H:\My Work 2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Security.Twitter.dll
+H:\My Work 2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Web.Infrastructure.dll
+H:\My Work 2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Newtonsoft.Json.dll
+H:\My Work 2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Owin.dll
+H:\My Work 2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\PagedList.dll
+H:\My Work 2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\PagedList.Mvc.dll
+H:\My Work 2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\System.Web.Helpers.dll
+H:\My Work 2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\System.Web.Mvc.dll
+H:\My Work 2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\System.Web.Optimization.dll
+H:\My Work 2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\System.Web.Razor.dll
+H:\My Work 2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\System.Web.WebPages.Deployment.dll
+H:\My Work 2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\System.Web.WebPages.dll
+H:\My Work 2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\System.Web.WebPages.Razor.dll
+H:\My Work 2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\WebGrease.dll
+H:\My Work 2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+H:\My Work 2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\PagedList.xml
+H:\My Work 2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\PagedList.Mvc.xml
+H:\My Work 2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\System.Web.Helpers.xml
+H:\My Work 2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\System.Web.Mvc.xml
+H:\My Work 2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\System.Web.Optimization.xml
+H:\My Work 2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\System.Web.Razor.xml
+H:\My Work 2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\System.Web.WebPages.xml
+H:\My Work 2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\System.Web.WebPages.Deployment.xml
+H:\My Work 2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\System.Web.WebPages.Razor.xml
+H:\My Work 2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Antlr3.Runtime.pdb
+H:\My Work 2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Newtonsoft.Json.xml
+H:\My Work 2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\EntityFramework.xml
+H:\My Work 2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\EntityFramework.SqlServer.xml
+H:\My Work 2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.AspNet.Identity.Core.xml
+H:\My Work 2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.AspNet.Identity.Owin.xml
+H:\My Work 2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.AspNet.Identity.EntityFramework.xml
+H:\My Work 2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.xml
+H:\My Work 2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Host.SystemWeb.xml
+H:\My Work 2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Security.xml
+H:\My Work 2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Security.Facebook.xml
+H:\My Work 2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Security.Cookies.xml
+H:\My Work 2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Security.OAuth.xml
+H:\My Work 2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Security.Google.xml
+H:\My Work 2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Security.Twitter.xml
+H:\My Work 2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\bin\Microsoft.Owin.Security.MicrosoftAccount.xml
+H:\My Work 2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\obj\Debug\Medical_Services.csprojResolveAssemblyReference.cache
+H:\My Work 2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\obj\Debug\Medical_Services.Migrations.Reinit.resources
+H:\My Work 2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\obj\Debug\Medical_Services.Migrations.Reinit1.resources
+H:\My Work 2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\obj\Debug\Medical_Services.Migrations.Applyforblooddonation.resources
+H:\My Work 2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\obj\Debug\Medical_Services.Migrations.mailbox.resources
+H:\My Work 2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\obj\Debug\Medical_Services.Migrations.applyforbloodrequest.resources
+H:\My Work 2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\obj\Debug\Medical_Services.Migrations.applyformedicinerequest.resources
+H:\My Work 2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\obj\Debug\Medical_Services.Migrations.applyformedicinesupply1.resources
+H:\My Work 2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\obj\Debug\Medical_Services.Migrations.Add.resources
+H:\My Work 2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\obj\Debug\Medical_Services.Migrations.Adddata.resources
+H:\My Work 2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\obj\Debug\Medical_Services.Migrations.Add1.resources
+H:\My Work 2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\obj\Debug\Medical_Services.csproj.GenerateResource.Cache
+H:\My Work 2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\obj\Debug\Medical Services.dll
+H:\My Work 2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\obj\Debug\Medical Services.pdb
+F:\6 - My Work for EXT\26-8-2021 My Work 2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\obj\Debug\Medical Services.dll
+F:\6 - My Work for EXT\26-8-2021 My Work 2021\2 - An electric web platform for medical services\Software\ASP.NET\Medical Services\Medical Services\obj\Debug\Medical Services.pdb
+C:\Users\User\Desktop\Medical Services\Medical Services\obj\Debug\Medical_Services.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\Medical Services\Medical Services\obj\Debug\Medical_Services.Migrations.Reinit.resources
+C:\Users\User\Desktop\Medical Services\Medical Services\obj\Debug\Medical_Services.Migrations.Reinit1.resources
+C:\Users\User\Desktop\Medical Services\Medical Services\obj\Debug\Medical_Services.Migrations.Applyforblooddonation.resources
+C:\Users\User\Desktop\Medical Services\Medical Services\obj\Debug\Medical_Services.Migrations.mailbox.resources
+C:\Users\User\Desktop\Medical Services\Medical Services\obj\Debug\Medical_Services.Migrations.applyforbloodrequest.resources
+C:\Users\User\Desktop\Medical Services\Medical Services\obj\Debug\Medical_Services.Migrations.applyformedicinerequest.resources
+C:\Users\User\Desktop\Medical Services\Medical Services\obj\Debug\Medical_Services.Migrations.applyformedicinesupply1.resources
+C:\Users\User\Desktop\Medical Services\Medical Services\obj\Debug\Medical_Services.Migrations.Add.resources
+C:\Users\User\Desktop\Medical Services\Medical Services\obj\Debug\Medical_Services.Migrations.Adddata.resources
+C:\Users\User\Desktop\Medical Services\Medical Services\obj\Debug\Medical_Services.Migrations.Add1.resources
+C:\Users\User\Desktop\Medical Services\Medical Services\obj\Debug\Medical_Services.csproj.GenerateResource.cache
+C:\Users\User\Desktop\Medical Services\Medical Services\obj\Debug\Medical_Services.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\Medical Services\Medical Services\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\User\Desktop\Medical Services\Medical Services\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\User\Desktop\Medical Services\Medical Services\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\User\Desktop\Medical Services\Medical Services\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\User\Desktop\Medical Services\Medical Services\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\User\Desktop\Medical Services\Medical Services\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\User\Desktop\Medical Services\Medical Services\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\User\Desktop\Medical Services\Medical Services\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\User\Desktop\Medical Services\Medical Services\bin\Antlr3.Runtime.dll
+C:\Users\User\Desktop\Medical Services\Medical Services\bin\EntityFramework.dll
+C:\Users\User\Desktop\Medical Services\Medical Services\bin\EntityFramework.SqlServer.dll
+C:\Users\User\Desktop\Medical Services\Medical Services\bin\Microsoft.AspNet.Identity.Core.dll
+C:\Users\User\Desktop\Medical Services\Medical Services\bin\Microsoft.AspNet.Identity.EntityFramework.dll
+C:\Users\User\Desktop\Medical Services\Medical Services\bin\Microsoft.AspNet.Identity.Owin.dll
+C:\Users\User\Desktop\Medical Services\Medical Services\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\User\Desktop\Medical Services\Medical Services\bin\Microsoft.Owin.dll
+C:\Users\User\Desktop\Medical Services\Medical Services\bin\Microsoft.Owin.Host.SystemWeb.dll
+C:\Users\User\Desktop\Medical Services\Medical Services\bin\Microsoft.Owin.Security.Cookies.dll
+C:\Users\User\Desktop\Medical Services\Medical Services\bin\Microsoft.Owin.Security.dll
+C:\Users\User\Desktop\Medical Services\Medical Services\bin\Microsoft.Owin.Security.Facebook.dll
+C:\Users\User\Desktop\Medical Services\Medical Services\bin\Microsoft.Owin.Security.Google.dll
+C:\Users\User\Desktop\Medical Services\Medical Services\bin\Microsoft.Owin.Security.MicrosoftAccount.dll
+C:\Users\User\Desktop\Medical Services\Medical Services\bin\Microsoft.Owin.Security.OAuth.dll
+C:\Users\User\Desktop\Medical Services\Medical Services\bin\Microsoft.Owin.Security.Twitter.dll
+C:\Users\User\Desktop\Medical Services\Medical Services\bin\Microsoft.Web.Infrastructure.dll
+C:\Users\User\Desktop\Medical Services\Medical Services\bin\Newtonsoft.Json.dll
+C:\Users\User\Desktop\Medical Services\Medical Services\bin\Owin.dll
+C:\Users\User\Desktop\Medical Services\Medical Services\bin\PagedList.dll
+C:\Users\User\Desktop\Medical Services\Medical Services\bin\PagedList.Mvc.dll
+C:\Users\User\Desktop\Medical Services\Medical Services\bin\System.Web.Helpers.dll
+C:\Users\User\Desktop\Medical Services\Medical Services\bin\System.Web.Mvc.dll
+C:\Users\User\Desktop\Medical Services\Medical Services\bin\System.Web.Optimization.dll
+C:\Users\User\Desktop\Medical Services\Medical Services\bin\System.Web.Razor.dll
+C:\Users\User\Desktop\Medical Services\Medical Services\bin\System.Web.WebPages.Deployment.dll
+C:\Users\User\Desktop\Medical Services\Medical Services\bin\System.Web.WebPages.dll
+C:\Users\User\Desktop\Medical Services\Medical Services\bin\System.Web.WebPages.Razor.dll
+C:\Users\User\Desktop\Medical Services\Medical Services\bin\WebGrease.dll
+C:\Users\User\Desktop\Medical Services\Medical Services\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\User\Desktop\Medical Services\Medical Services\bin\PagedList.xml
+C:\Users\User\Desktop\Medical Services\Medical Services\bin\PagedList.Mvc.xml
+C:\Users\User\Desktop\Medical Services\Medical Services\bin\System.Web.Helpers.xml
+C:\Users\User\Desktop\Medical Services\Medical Services\bin\System.Web.Mvc.xml
+C:\Users\User\Desktop\Medical Services\Medical Services\bin\System.Web.Optimization.xml
+C:\Users\User\Desktop\Medical Services\Medical Services\bin\System.Web.Razor.xml
+C:\Users\User\Desktop\Medical Services\Medical Services\bin\System.Web.WebPages.xml
+C:\Users\User\Desktop\Medical Services\Medical Services\bin\System.Web.WebPages.Deployment.xml
+C:\Users\User\Desktop\Medical Services\Medical Services\bin\System.Web.WebPages.Razor.xml
+C:\Users\User\Desktop\Medical Services\Medical Services\bin\Antlr3.Runtime.pdb
+C:\Users\User\Desktop\Medical Services\Medical Services\bin\Newtonsoft.Json.xml
+C:\Users\User\Desktop\Medical Services\Medical Services\bin\EntityFramework.xml
+C:\Users\User\Desktop\Medical Services\Medical Services\bin\EntityFramework.SqlServer.xml
+C:\Users\User\Desktop\Medical Services\Medical Services\bin\Microsoft.AspNet.Identity.Core.xml
+C:\Users\User\Desktop\Medical Services\Medical Services\bin\Microsoft.AspNet.Identity.Owin.xml
+C:\Users\User\Desktop\Medical Services\Medical Services\bin\Microsoft.AspNet.Identity.EntityFramework.xml
+C:\Users\User\Desktop\Medical Services\Medical Services\bin\Microsoft.Owin.xml
+C:\Users\User\Desktop\Medical Services\Medical Services\bin\Microsoft.Owin.Host.SystemWeb.xml
+C:\Users\User\Desktop\Medical Services\Medical Services\bin\Microsoft.Owin.Security.xml
+C:\Users\User\Desktop\Medical Services\Medical Services\bin\Microsoft.Owin.Security.Facebook.xml
+C:\Users\User\Desktop\Medical Services\Medical Services\bin\Microsoft.Owin.Security.Cookies.xml
+C:\Users\User\Desktop\Medical Services\Medical Services\bin\Microsoft.Owin.Security.OAuth.xml
+C:\Users\User\Desktop\Medical Services\Medical Services\bin\Microsoft.Owin.Security.Google.xml
+C:\Users\User\Desktop\Medical Services\Medical Services\bin\Microsoft.Owin.Security.Twitter.xml
+C:\Users\User\Desktop\Medical Services\Medical Services\bin\Microsoft.Owin.Security.MicrosoftAccount.xml
+C:\Users\User\Desktop\Medical Services\Medical Services\obj\Debug\Medical_Services.csproj.CopyComplete
+C:\Users\User\Desktop\Medical Services\Medical Services\obj\Debug\Medical Services.dll
+C:\Users\User\Desktop\Medical Services\Medical Services\obj\Debug\Medical Services.pdb
+C:\Users\User\Desktop\Medical Services\Medical Services\bin\roslyn\csc.exe
+C:\Users\User\Desktop\Medical Services\Medical Services\bin\roslyn\csc.exe.config
+C:\Users\User\Desktop\Medical Services\Medical Services\bin\roslyn\csc.rsp
+C:\Users\User\Desktop\Medical Services\Medical Services\bin\roslyn\csi.exe
+C:\Users\User\Desktop\Medical Services\Medical Services\bin\roslyn\csi.exe.config
+C:\Users\User\Desktop\Medical Services\Medical Services\bin\roslyn\csi.rsp
+C:\Users\User\Desktop\Medical Services\Medical Services\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\Users\User\Desktop\Medical Services\Medical Services\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\User\Desktop\Medical Services\Medical Services\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\Users\User\Desktop\Medical Services\Medical Services\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\Users\User\Desktop\Medical Services\Medical Services\bin\roslyn\Microsoft.Managed.Core.targets
+C:\Users\User\Desktop\Medical Services\Medical Services\bin\roslyn\System.Buffers.dll
+C:\Users\User\Desktop\Medical Services\Medical Services\bin\roslyn\System.Memory.dll
+C:\Users\User\Desktop\Medical Services\Medical Services\bin\roslyn\System.Numerics.Vectors.dll
+C:\Users\User\Desktop\Medical Services\Medical Services\bin\roslyn\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\User\Desktop\Medical Services\Medical Services\bin\roslyn\System.Text.Encoding.CodePages.dll
+C:\Users\User\Desktop\Medical Services\Medical Services\bin\roslyn\System.Threading.Tasks.Extensions.dll
+C:\Users\User\Desktop\Medical Services\Medical Services\bin\roslyn\vbc.exe
+C:\Users\User\Desktop\Medical Services\Medical Services\bin\roslyn\vbc.exe.config
+C:\Users\User\Desktop\Medical Services\Medical Services\bin\roslyn\vbc.rsp
+C:\Users\User\Desktop\Medical Services\Medical Services\bin\roslyn\VBCSCompiler.exe
+C:\Users\User\Desktop\Medical Services\Medical Services\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\User\Desktop\Medical Services\Medical Services\bin\Medical Services.dll.config
+C:\Users\User\Desktop\Medical Services\Medical Services\bin\Medical Services.dll
+C:\Users\User\Desktop\Medical Services\Medical Services\bin\Medical Services.pdb
+C:\Users\User\Desktop\Medical-Aids-Platform\Medical Services\bin\roslyn\csc.exe
+C:\Users\User\Desktop\Medical-Aids-Platform\Medical Services\bin\roslyn\csc.exe.config
+C:\Users\User\Desktop\Medical-Aids-Platform\Medical Services\bin\roslyn\csc.rsp
+C:\Users\User\Desktop\Medical-Aids-Platform\Medical Services\bin\roslyn\csi.exe
+C:\Users\User\Desktop\Medical-Aids-Platform\Medical Services\bin\roslyn\csi.exe.config
+C:\Users\User\Desktop\Medical-Aids-Platform\Medical Services\bin\roslyn\csi.rsp
+C:\Users\User\Desktop\Medical-Aids-Platform\Medical Services\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\User\Desktop\Medical-Aids-Platform\Medical Services\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\User\Desktop\Medical-Aids-Platform\Medical Services\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\Users\User\Desktop\Medical-Aids-Platform\Medical Services\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\User\Desktop\Medical-Aids-Platform\Medical Services\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\User\Desktop\Medical-Aids-Platform\Medical Services\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\User\Desktop\Medical-Aids-Platform\Medical Services\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\User\Desktop\Medical-Aids-Platform\Medical Services\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\Users\User\Desktop\Medical-Aids-Platform\Medical Services\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\Users\User\Desktop\Medical-Aids-Platform\Medical Services\bin\roslyn\Microsoft.Managed.Core.targets
+C:\Users\User\Desktop\Medical-Aids-Platform\Medical Services\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\User\Desktop\Medical-Aids-Platform\Medical Services\bin\roslyn\System.Buffers.dll
+C:\Users\User\Desktop\Medical-Aids-Platform\Medical Services\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\User\Desktop\Medical-Aids-Platform\Medical Services\bin\roslyn\System.Memory.dll
+C:\Users\User\Desktop\Medical-Aids-Platform\Medical Services\bin\roslyn\System.Numerics.Vectors.dll
+C:\Users\User\Desktop\Medical-Aids-Platform\Medical Services\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\User\Desktop\Medical-Aids-Platform\Medical Services\bin\roslyn\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\User\Desktop\Medical-Aids-Platform\Medical Services\bin\roslyn\System.Text.Encoding.CodePages.dll
+C:\Users\User\Desktop\Medical-Aids-Platform\Medical Services\bin\roslyn\System.Threading.Tasks.Extensions.dll
+C:\Users\User\Desktop\Medical-Aids-Platform\Medical Services\bin\roslyn\vbc.exe
+C:\Users\User\Desktop\Medical-Aids-Platform\Medical Services\bin\roslyn\vbc.exe.config
+C:\Users\User\Desktop\Medical-Aids-Platform\Medical Services\bin\roslyn\vbc.rsp
+C:\Users\User\Desktop\Medical-Aids-Platform\Medical Services\bin\roslyn\VBCSCompiler.exe
+C:\Users\User\Desktop\Medical-Aids-Platform\Medical Services\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\User\Desktop\Medical-Aids-Platform\Medical Services\bin\Medical Services.dll.config
+C:\Users\User\Desktop\Medical-Aids-Platform\Medical Services\bin\Medical Services.dll
+C:\Users\User\Desktop\Medical-Aids-Platform\Medical Services\bin\Medical Services.pdb
+C:\Users\User\Desktop\Medical-Aids-Platform\Medical Services\bin\Antlr3.Runtime.dll
+C:\Users\User\Desktop\Medical-Aids-Platform\Medical Services\bin\EntityFramework.dll
+C:\Users\User\Desktop\Medical-Aids-Platform\Medical Services\bin\EntityFramework.SqlServer.dll
+C:\Users\User\Desktop\Medical-Aids-Platform\Medical Services\bin\Microsoft.AspNet.Identity.Core.dll
+C:\Users\User\Desktop\Medical-Aids-Platform\Medical Services\bin\Microsoft.AspNet.Identity.EntityFramework.dll
+C:\Users\User\Desktop\Medical-Aids-Platform\Medical Services\bin\Microsoft.AspNet.Identity.Owin.dll
+C:\Users\User\Desktop\Medical-Aids-Platform\Medical Services\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\User\Desktop\Medical-Aids-Platform\Medical Services\bin\Microsoft.Owin.dll
+C:\Users\User\Desktop\Medical-Aids-Platform\Medical Services\bin\Microsoft.Owin.Host.SystemWeb.dll
+C:\Users\User\Desktop\Medical-Aids-Platform\Medical Services\bin\Microsoft.Owin.Security.Cookies.dll
+C:\Users\User\Desktop\Medical-Aids-Platform\Medical Services\bin\Microsoft.Owin.Security.dll
+C:\Users\User\Desktop\Medical-Aids-Platform\Medical Services\bin\Microsoft.Owin.Security.Facebook.dll
+C:\Users\User\Desktop\Medical-Aids-Platform\Medical Services\bin\Microsoft.Owin.Security.Google.dll
+C:\Users\User\Desktop\Medical-Aids-Platform\Medical Services\bin\Microsoft.Owin.Security.MicrosoftAccount.dll
+C:\Users\User\Desktop\Medical-Aids-Platform\Medical Services\bin\Microsoft.Owin.Security.OAuth.dll
+C:\Users\User\Desktop\Medical-Aids-Platform\Medical Services\bin\Microsoft.Owin.Security.Twitter.dll
+C:\Users\User\Desktop\Medical-Aids-Platform\Medical Services\bin\Microsoft.Web.Infrastructure.dll
+C:\Users\User\Desktop\Medical-Aids-Platform\Medical Services\bin\Newtonsoft.Json.dll
+C:\Users\User\Desktop\Medical-Aids-Platform\Medical Services\bin\Owin.dll
+C:\Users\User\Desktop\Medical-Aids-Platform\Medical Services\bin\PagedList.dll
+C:\Users\User\Desktop\Medical-Aids-Platform\Medical Services\bin\PagedList.Mvc.dll
+C:\Users\User\Desktop\Medical-Aids-Platform\Medical Services\bin\System.Web.Helpers.dll
+C:\Users\User\Desktop\Medical-Aids-Platform\Medical Services\bin\System.Web.Mvc.dll
+C:\Users\User\Desktop\Medical-Aids-Platform\Medical Services\bin\System.Web.Optimization.dll
+C:\Users\User\Desktop\Medical-Aids-Platform\Medical Services\bin\System.Web.Razor.dll
+C:\Users\User\Desktop\Medical-Aids-Platform\Medical Services\bin\System.Web.WebPages.Deployment.dll
+C:\Users\User\Desktop\Medical-Aids-Platform\Medical Services\bin\System.Web.WebPages.dll
+C:\Users\User\Desktop\Medical-Aids-Platform\Medical Services\bin\System.Web.WebPages.Razor.dll
+C:\Users\User\Desktop\Medical-Aids-Platform\Medical Services\bin\WebGrease.dll
+C:\Users\User\Desktop\Medical-Aids-Platform\Medical Services\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\User\Desktop\Medical-Aids-Platform\Medical Services\bin\PagedList.xml
+C:\Users\User\Desktop\Medical-Aids-Platform\Medical Services\bin\PagedList.Mvc.xml
+C:\Users\User\Desktop\Medical-Aids-Platform\Medical Services\bin\System.Web.Helpers.xml
+C:\Users\User\Desktop\Medical-Aids-Platform\Medical Services\bin\System.Web.Mvc.xml
+C:\Users\User\Desktop\Medical-Aids-Platform\Medical Services\bin\System.Web.Optimization.xml
+C:\Users\User\Desktop\Medical-Aids-Platform\Medical Services\bin\System.Web.Razor.xml
+C:\Users\User\Desktop\Medical-Aids-Platform\Medical Services\bin\System.Web.WebPages.xml
+C:\Users\User\Desktop\Medical-Aids-Platform\Medical Services\bin\System.Web.WebPages.Deployment.xml
+C:\Users\User\Desktop\Medical-Aids-Platform\Medical Services\bin\System.Web.WebPages.Razor.xml
+C:\Users\User\Desktop\Medical-Aids-Platform\Medical Services\bin\Antlr3.Runtime.pdb
+C:\Users\User\Desktop\Medical-Aids-Platform\Medical Services\bin\Newtonsoft.Json.xml
+C:\Users\User\Desktop\Medical-Aids-Platform\Medical Services\bin\EntityFramework.xml
+C:\Users\User\Desktop\Medical-Aids-Platform\Medical Services\bin\EntityFramework.SqlServer.xml
+C:\Users\User\Desktop\Medical-Aids-Platform\Medical Services\bin\Microsoft.AspNet.Identity.Core.xml
+C:\Users\User\Desktop\Medical-Aids-Platform\Medical Services\bin\Microsoft.AspNet.Identity.Owin.xml
+C:\Users\User\Desktop\Medical-Aids-Platform\Medical Services\bin\Microsoft.AspNet.Identity.EntityFramework.xml
+C:\Users\User\Desktop\Medical-Aids-Platform\Medical Services\bin\Microsoft.Owin.xml
+C:\Users\User\Desktop\Medical-Aids-Platform\Medical Services\bin\Microsoft.Owin.Host.SystemWeb.xml
+C:\Users\User\Desktop\Medical-Aids-Platform\Medical Services\bin\Microsoft.Owin.Security.xml
+C:\Users\User\Desktop\Medical-Aids-Platform\Medical Services\bin\Microsoft.Owin.Security.Facebook.xml
+C:\Users\User\Desktop\Medical-Aids-Platform\Medical Services\bin\Microsoft.Owin.Security.Cookies.xml
+C:\Users\User\Desktop\Medical-Aids-Platform\Medical Services\bin\Microsoft.Owin.Security.OAuth.xml
+C:\Users\User\Desktop\Medical-Aids-Platform\Medical Services\bin\Microsoft.Owin.Security.Google.xml
+C:\Users\User\Desktop\Medical-Aids-Platform\Medical Services\bin\Microsoft.Owin.Security.Twitter.xml
+C:\Users\User\Desktop\Medical-Aids-Platform\Medical Services\bin\Microsoft.Owin.Security.MicrosoftAccount.xml
+C:\Users\User\Desktop\Medical-Aids-Platform\Medical Services\obj\Debug\Medical_Services.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\Medical-Aids-Platform\Medical Services\obj\Debug\Medical_Services.Migrations.Reinit.resources
+C:\Users\User\Desktop\Medical-Aids-Platform\Medical Services\obj\Debug\Medical_Services.Migrations.Reinit1.resources
+C:\Users\User\Desktop\Medical-Aids-Platform\Medical Services\obj\Debug\Medical_Services.Migrations.Applyforblooddonation.resources
+C:\Users\User\Desktop\Medical-Aids-Platform\Medical Services\obj\Debug\Medical_Services.Migrations.mailbox.resources
+C:\Users\User\Desktop\Medical-Aids-Platform\Medical Services\obj\Debug\Medical_Services.Migrations.applyforbloodrequest.resources
+C:\Users\User\Desktop\Medical-Aids-Platform\Medical Services\obj\Debug\Medical_Services.Migrations.applyformedicinerequest.resources
+C:\Users\User\Desktop\Medical-Aids-Platform\Medical Services\obj\Debug\Medical_Services.Migrations.applyformedicinesupply1.resources
+C:\Users\User\Desktop\Medical-Aids-Platform\Medical Services\obj\Debug\Medical_Services.Migrations.Add.resources
+C:\Users\User\Desktop\Medical-Aids-Platform\Medical Services\obj\Debug\Medical_Services.Migrations.Adddata.resources
+C:\Users\User\Desktop\Medical-Aids-Platform\Medical Services\obj\Debug\Medical_Services.Migrations.Add1.resources
+C:\Users\User\Desktop\Medical-Aids-Platform\Medical Services\obj\Debug\Medical_Services.csproj.GenerateResource.cache
+C:\Users\User\Desktop\Medical-Aids-Platform\Medical Services\obj\Debug\Medical_Services.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\Medical-Aids-Platform\Medical Services\obj\Debug\Medical_Services.csproj.CopyComplete
+C:\Users\User\Desktop\Medical-Aids-Platform\Medical Services\obj\Debug\Medical Services.dll
+C:\Users\User\Desktop\Medical-Aids-Platform\Medical Services\obj\Debug\Medical Services.pdb

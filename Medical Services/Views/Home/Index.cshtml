@@ -1,0 +1,40 @@
+﻿@using Microsoft.AspNet.Identity
+@using Medical_Services.Models
+
+
+@{
+    ViewBag.Title = "Home Page";
+}
+
+<div class="jumbotron">
+    <h1>منصة الخدمات الطبية</h1>
+    <p class="lead">  يهدف هذا الموقع إلى تلبية احتياجات المشتركين من الأدوية وزمر الدم، عن طريق إنشاء شبكة من التواصل التي تتيح لكل المشتركين الاستفادة من الخدمات الطبية.</p>
+</div>
+
+<div class="row">
+    <div class="col-md-6">
+        <h2>خدمات الزمر الدموية</h2>  
+            <div class="col-md-6">
+                <img class="image-set" src="~/images/D2.png"  style="width:148px; height:148px;" />
+                <a href="~/BloodDonations">التبرع بالدم</a>
+                
+            </div>
+           <div class="col-md-6">               
+               <img class="image-set" src="~/images/D1.jpg"  style="width:148px; height:148px;" />
+                <a href="~/BloodRequests">طلب زمرة دم</a>
+           </div>
+       </div>
+            
+    <div class="col-md-6">
+        <h2>خدمات الأدوية</h2>
+        <div class="col-md-6">
+            <img class="image-set" src="~/images/D4.png"   style="width:148px; height:148px;"/>
+            <a href="~/MedicineSupplies">تأمين دواء</a>
+
+        </div>
+        <div class="col-md-6">
+            <img class="image-set" src="~/images/D3.png"  style="width:148px; height:148px;" />
+            <a href="~/MedicineRequests">طلب دواء</a>
+        </div>
+    </div>
+</div>

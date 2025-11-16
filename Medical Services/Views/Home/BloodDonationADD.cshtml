@@ -1,0 +1,152 @@
+﻿@model IEnumerable<Medical_Services.Models.BloodDonation>
+@using Microsoft.AspNet.Identity
+@using Medical_Services.Models
+
+
+@{
+    ViewBag.Title = "BloodDonationADD";
+    Layout = "~/Views/Shared/_MainLayout.cshtml";
+}
+
+
+<h1 style="margin-bottom:20px; color:mediumvioletred">إعلانات التبرع بالدم </h1>
+
+@{
+    var db = new ApplicationDbContext();
+    var blooddonationlist_1 = db.BloodDonations.Where(a => a.BloodTypeCategoryId == 1).ToList();
+    var blooddonationlist_2 = db.BloodDonations.Where(a => a.BloodTypeCategoryId == 2).ToList();
+    var blooddonationlist_3 = db.BloodDonations.Where(a => a.BloodTypeCategoryId == 3).ToList();
+    var blooddonationlist_4 = db.BloodDonations.Where(a => a.BloodTypeCategoryId == 4).ToList();
+}
+
+<div class="row">
+
+    <div class="panel-heading alert alert-info">
+        <h1>زمرة الدم (A)</h1>
+    </div>
+    <div class="row panel-body">
+        @if (blooddonationlist_1.Count > 0)
+        {
+            foreach (var subItem in blooddonationlist_1)
+            {
+                var user = db.Users.Where(a => a.Id == subItem.UserId).SingleOrDefault();
+                <div class="col-md-3 thumbnail img-size" style="margin-right:20px; margin-left:20px; margin-bottom:30px; min-height:150px">
+                    <img src="~/images/D2.png" width="150px" height="150px"/>
+                    <h3>
+                        @Html.DisplayFor(modelItem => subItem.BloodGroup)@Html.DisplayFor(modelItem => subItem.Rhesus)
+                       خضاب الدم @Html.DisplayFor(modelItem => subItem.Hemoglobin)
+                    </h3>
+                    <h4>@user.UserType</h4>
+                    <h5>@Html.Raw(HttpUtility.HtmlDecode(Html.DisplayFor(model => subItem.Message).ToString()))</h5>
+                    @Html.ActionLink("التفاصيل", "Details_BloodDonation", "Home", new { AddID = subItem.Id }, new { @class = "btn btn-primary" })
+                </div>
+             }
+        }
+        else
+        {
+            <div class="col-md-12" style="margin-right:20px; margin-left:20px; margin-bottom:30px; min-height:150px">
+                <h3>
+                    عذراً، لا يوجد اعلانات مرتبطة بهذه الزمرة حتى الآن.
+                </h3>
+            </div>
+        }
+    </div>
+
+    <div class="panel-heading alert alert-info">
+        <h1>زمرة الدم (B)</h1>
+    </div>
+    <div class="row panel-body">
+        @if (blooddonationlist_2.Count > 0)
+        {
+            foreach (var subItem in blooddonationlist_2)
+            {
+                var user = db.Users.Where(a => a.Id == subItem.UserId).SingleOrDefault();
+                <div class="col-md-3 thumbnail img-size" style="margin-right:20px; margin-left:20px; margin-bottom:30px; min-height:150px">
+                    <img src="~/images/D2.png" width="150px" height="150px" />
+                    <h3>
+                        @Html.DisplayFor(modelItem => subItem.BloodGroup)@Html.DisplayFor(modelItem => subItem.Rhesus)
+                        خضاب الدم @Html.DisplayFor(modelItem => subItem.Hemoglobin)
+                    </h3>
+                    <h4>@user.UserType</h4>
+                    <h5>@Html.Raw(HttpUtility.HtmlDecode(Html.DisplayFor(model => subItem.Message).ToString()))</h5>
+                    @Html.ActionLink("التفاصيل", "Details_BloodDonation", "Home", new { AddID = subItem.Id }, new { @class = "btn btn-primary" })
+                </div>
+            }
+        }
+        else
+        {
+            <div class="col-md-12" style="margin-right:20px; margin-left:20px; margin-bottom:30px; min-height:150px">
+                <h3>
+                    عذراً، لا يوجد اعلانات مرتبطة بهذه الزمرة حتى الآن.
+                </h3>
+            </div>
+        }
+    </div>
+
+
+    <div class="panel-heading alert alert-info">
+        <h1>زمرة الدم (AB)</h1>
+    </div>
+    <div class="row panel-body">
+        @if (blooddonationlist_3.Count > 0)
+        {
+            foreach (var subItem in blooddonationlist_3)
+            {
+                var user = db.Users.Where(a => a.Id == subItem.UserId).SingleOrDefault();
+                <div class="col-md-3 thumbnail img-size" style="margin-right:20px; margin-left:20px; margin-bottom:30px; min-height:150px">
+                    <img src="~/images/D2.png" width="150px" height="150px" />
+                    <h3>
+                        @Html.DisplayFor(modelItem => subItem.BloodGroup)@Html.DisplayFor(modelItem => subItem.Rhesus)
+                        خضاب الدم @Html.DisplayFor(modelItem => subItem.Hemoglobin)
+                    </h3>
+                    <h4>@user.UserType</h4>
+                    <h5>@Html.Raw(HttpUtility.HtmlDecode(Html.DisplayFor(model => subItem.Message).ToString()))</h5>
+                    @Html.ActionLink("التفاصيل", "Details_BloodDonation", "Home", new { AddID = subItem.Id }, new { @class = "btn btn-primary" })
+                </div>
+            }
+        }
+        else
+        {
+            <div class="col-md-12" style="margin-right:20px; margin-left:20px; margin-bottom:30px; min-height:150px">
+                <h3>
+                    عذراً، لا يوجد اعلانات مرتبطة بهذه الزمرة حتى الآن.
+                </h3>
+            </div>
+        }
+    </div>
+
+
+
+    <div class="panel-heading alert alert-info">
+        <h1>زمرة الدم (O)</h1>
+    </div>
+    <div class="row panel-body">
+        @if (blooddonationlist_4.Count > 0)
+        {
+            foreach (var subItem in blooddonationlist_4)
+            {
+                var user = db.Users.Where(a => a.Id == subItem.UserId).SingleOrDefault();
+                <div class="col-md-3 thumbnail img-size" style="margin-right:20px; margin-left:20px; margin-bottom:30px; min-height:150px">
+                    <img src="~/images/D2.png" width="150px" height="150px" />
+                    <h3>
+                        @Html.DisplayFor(modelItem => subItem.BloodGroup)@Html.DisplayFor(modelItem => subItem.Rhesus)
+                        خضاب الدم @Html.DisplayFor(modelItem => subItem.Hemoglobin)
+                    </h3>
+                    <h4>@user.UserType</h4>
+                    <h5>@Html.Raw(HttpUtility.HtmlDecode(Html.DisplayFor(model => subItem.Message).ToString()))</h5>
+                    @Html.ActionLink("التفاصيل", "Details_BloodDonation", "Home", new { AddID = subItem.Id }, new { @class = "btn btn-primary" })
+                </div>
+            }
+        }
+        else
+        {
+            <div class="col-md-12" style="margin-right:20px; margin-left:20px; margin-bottom:30px; min-height:150px">
+                <h3>
+                    عذراً، لا يوجد اعلانات مرتبطة بهذه الزمرة حتى الآن.
+                </h3>
+            </div>
+        }
+    </div>
+
+
+</div>

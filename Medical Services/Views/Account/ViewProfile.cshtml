@@ -1,0 +1,147 @@
+﻿@model  Medical_Services.Models.ApplicationUser
+@using Microsoft.AspNet.Identity
+@using Medical_Services.Models
+@{
+    ViewBag.Title = "ViewProfile";
+    Layout = "~/Views/Shared/_MainLayout.cshtml";
+}
+@{
+    var db = new ApplicationDbContext();
+    var UserID = User.Identity.GetUserId();
+    BloodType bloodtype = db.BloodTypes.Where(a => a.UserId == UserID).SingleOrDefault();
+    var Current_user = db.Users.Where(a => a.Id == UserID).SingleOrDefault();
+}
+
+
+<div class="row">
+    @*//-------------------------------------------------*@
+
+    <div class="col-md-6">
+        <h2>معلومات شخصية</h2>
+
+        <dl class="dl-horizontal">
+            <dt>
+                اسم المشترك
+            </dt>
+
+            <dd>
+                @Html.DisplayFor(model => model.UserName)
+            </dd>
+
+            <dt>
+                @Html.DisplayNameFor(model => model.MiddleName)
+            </dt>
+
+            <dd>
+                @Html.DisplayFor(model => model.MiddleName)
+            </dd>
+            <dt>
+                @Html.DisplayNameFor(model => model.LastName)
+            </dt>
+
+            <dd>
+                @Html.DisplayFor(model => model.LastName)
+            </dd>
+            <dt>
+                @Html.DisplayNameFor(model => model.Address)
+            </dt>
+
+            <dd>
+                @Html.DisplayFor(model => model.Address)
+            </dd>
+            <dt>
+                @Html.DisplayNameFor(model => model.Mobile)
+            </dt>
+
+            <dd>
+                @Html.DisplayFor(model => model.Mobile)
+            </dd>
+            <dt>
+                @Html.DisplayNameFor(model => model.NationalId)
+            </dt>
+
+            <dd>
+                @Html.DisplayFor(model => model.NationalId)
+            </dd>
+            <dt>
+                @Html.DisplayNameFor(model => model.SocialStatus)
+            </dt>
+
+            <dd>
+                @Html.DisplayFor(model => model.SocialStatus)
+            </dd>
+            <dt>
+                @Html.DisplayNameFor(model => model.DOB)
+            </dt>
+
+            <dd>
+                @Html.DisplayFor(model => model.DOB)
+            </dd>
+        </dl>
+
+        <div>
+            <dl class="dl-horizontal">
+                <dt>
+                    نوع الحساب
+                </dt>
+
+                <dd>
+                    @Current_user.UserType
+                </dd>
+            </dl>
+        </div>
+    </div>
+
+
+    @*------------------------------------------------------------------*@
+    <div class="col-md-6">
+        <h2>معلومات صحية</h2>
+        <dl class="dl-horizontal">
+            <dt>
+                <h4>زمرة الدم</h4>
+            </dt>
+
+            <dd>
+                <h4 >
+                    @{
+                        if (bloodtype != null)
+                        {@bloodtype.BloodGroup @bloodtype.Rhesus }
+                        else
+                        {
+                            <h4 class="control-label col-md-4">زمرة الدم غير محددة</h4>
+                            <div class="control-label col-md-4">
+                                @Html.ActionLink("تحديد زمرة الدم", "Create", "BloodTypes")
+                            </div>
+                        }
+                    }
+                </h4>
+            </dd> 
+            <dt>
+                @Html.DisplayNameFor(model => model.Weight)
+            </dt>
+
+            <dd>
+                @Html.DisplayFor(model => model.Weight)
+            </dd>           
+
+        </dl>
+        
+    </div>
+    @*------------------------------------------------------------------*@
+    <div class="col-md-6">
+        <h2>صورة شخصية</h2>
+        <dl class="dl-horizontal">
+            <dd>
+                <img src="~/uploads/@Current_user.ImagePath" class="thumbnail"
+                     style="width:148px; height:148px;" />
+            </dd>
+
+        </dl>
+
+    </div>
+</div>
+
+<div>
+    @Html.ActionLink("تعديل الحساب", "EditProfile")
+</div>
+    

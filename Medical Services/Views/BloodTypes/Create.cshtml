@@ -1,0 +1,81 @@
+﻿@using Microsoft.AspNet.Identity
+@using Medical_Services.Models
+@model Medical_Services.Models.BloodType
+
+@{
+    ViewBag.Title = "Create";
+    Layout = "~/Views/Shared/_MainLayout.cshtml";
+}
+
+<h2>تخصيص زمرة دم</h2>
+
+@using (Html.BeginForm())
+{
+    @Html.AntiForgeryToken()
+
+    <div class="form-horizontal">
+        <hr />
+        @Html.ValidationSummary(true, "", new { @class = "text-danger" })
+
+        @{
+            var db = new ApplicationDbContext();
+            var UserID = User.Identity.GetUserId();
+            var user = db.Users.Where(a => a.Id == UserID).SingleOrDefault();
+        }
+
+        <div class="form-group">
+            @Html.LabelFor(model => model.user.UserName, "اسم المشترك", htmlAttributes: new { @class = "control-label col-md-2" })
+            <div class="col-md-10">
+                @user.UserName
+            </div>
+        </div>
+
+        <div class="form-group">
+            @Html.LabelFor(model => model.user.UserName, "نوع الحساب", htmlAttributes: new { @class = "control-label col-md-2" })
+            <div class="col-md-10">
+                @user.UserType
+            </div>
+        </div>
+
+        <div class="form-group">
+            @Html.LabelFor(model => model.BloodTypeCategoryId, "زمرة الدم", htmlAttributes: new { @class = "control-label col-md-2" })
+            <div class="col-md-10">
+                @Html.DropDownList("BloodTypeCategoryId", null, htmlAttributes: new { @class = "form-control" })
+                @Html.ValidationMessageFor(model => model.BloodTypeCategoryId, "", new { @class = "text-danger" })
+            </div>
+        </div>
+        <div class="form-group">
+            @Html.LabelFor(model => model.Rhesus, htmlAttributes: new { @class = "control-label col-md-2" })
+            <div class="col-md-10">
+               @* @Html.EditorFor(model => model.Rhesus, new { htmlAttributes = new { @class = "form-control" } })*@
+              @Html.DropDownList("Rhesus", new List<SelectListItem>
+
+                 {
+                    new SelectListItem{ Text="+", Value = "+" },
+                    new SelectListItem{ Text="-", Value = "-" }
+                 }) 
+                  @Html.ValidationMessageFor(model => model.Rhesus, "", new { @class = "text-danger" })
+            </div>
+        </div>
+
+
+
+        @*<div class="form-group">
+            @Html.LabelFor(model => model.UserId, "UserId", htmlAttributes: new { @class = "control-label col-md-2" })
+            <div class="col-md-10">
+                @Html.DropDownList("UserId", null, htmlAttributes: new { @class = "form-control" })
+                @Html.ValidationMessageFor(model => model.UserId, "", new { @class = "text-danger" })
+            </div>
+        </div>*@
+
+        <div class="form-group">
+            <div class="col-md-offset-2 col-md-10">
+                <input type="submit" value="تخصيص" class="btn btn-primary" />
+            </div>
+        </div>
+    </div>
+}
+
+<div>
+    @Html.ActionLink("العودة إلى القائمة","Register", "Account")
+</div>

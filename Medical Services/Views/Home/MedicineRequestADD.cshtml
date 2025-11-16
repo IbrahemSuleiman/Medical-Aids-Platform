@@ -1,0 +1,40 @@
+﻿@model IEnumerable<Medical_Services.Models.CategoryMedicine>
+@using Microsoft.AspNet.Identity
+@using Medical_Services.Models
+
+@{
+    ViewBag.Title = "MedicineRequestAdd";
+    Layout = "~/Views/Shared/_MainLayout.cshtml";
+}
+
+
+<h1 style="margin-bottom:20px; color:mediumvioletred">إعلانات احتياج الأدوية </h1>
+
+
+@foreach (var item in Model)
+{
+    <div class="panel panel-info">
+        <div class="panel-heading">
+            <h1>@Html.DisplayFor(modelItem => item.CategoryName)</h1>
+        </div>
+        <div class="row panel-body">
+            @{
+                var db = new ApplicationDbContext();
+                var medicinelist = db.MedicineRequests.Where(a => a.MedicineCategoryId == item.Id).ToList();
+
+                foreach (var subItem in medicinelist)
+                {
+                    <div class="col-md-3 thumbnail img-size" style="margin-left:20px; margin-bottom:30px; min-height:150">
+                        <img src="~/images/D4.png" width="150px" height="150px" />
+                        <h3>@Html.DisplayFor(modelItem => subItem.MedicineName)</h3>
+                        <h4> الكمية المطلوبة @Html.Raw(HttpUtility.HtmlDecode(Html.DisplayFor(model => subItem.Quantity).ToString())) علبة</h4>
+                        <h5>@Html.DisplayFor(modelItem => subItem.Note)</h5>
+                        @Html.ActionLink("التفاصيل", "Details_MedicineRequestADD", new { AddID = subItem.Id }, new { @class = "btn btn-primary" })
+                    </div>
+                }
+
+            }
+            
+        </div>
+    </div>
+                }

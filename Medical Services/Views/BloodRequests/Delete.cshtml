@@ -1,0 +1,72 @@
+﻿@model Medical_Services.Models.BloodRequest
+@using Microsoft.AspNet.Identity
+@using Medical_Services.Models
+@{
+    ViewBag.Title = "Delete";
+    Layout = "~/Views/Shared/_MainLayout.cshtml";
+}
+
+@{
+    var db = new ApplicationDbContext();
+    var user = db.Users.Where(a => a.Id == Model.UserId).SingleOrDefault();
+    BloodType bloodtype = db.BloodTypes.Where(a => a.UserId == Model.UserId).SingleOrDefault();
+    var donatedate = System.DateTime.Now.ToString();
+}
+<h2>حذف طلب</h2>
+
+<h3>هل أنت متأكد من خيار الحذف؟</h3>
+<div>
+ 
+    <hr />
+    <dl class="dl-horizontal">
+        <dt>
+            اسم المشترك
+        </dt>
+
+        <dd>
+            @user.UserName
+        </dd>
+
+        <dt>
+            @Html.DisplayNameFor(model => model.BloodGroup)
+        </dt>
+
+        <dd>
+            @bloodtype.BloodGroup@bloodtype.Rhesus
+        </dd>
+
+        <dt>
+            @Html.DisplayNameFor(model => model.Amount)
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.Amount)
+        </dd>
+
+        <dt>
+            @Html.DisplayNameFor(model => model.Note)
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.Note)
+        </dd>
+
+        <dt>
+            @Html.DisplayNameFor(model => model.RequestDate)
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.RequestDate)
+        </dd>
+
+    </dl>
+
+    @using (Html.BeginForm()) {
+        @Html.AntiForgeryToken()
+
+        <div class="form-actions no-color">
+            <input type="submit" value="حذف" class="btn btn-primary" /> |
+            @Html.ActionLink("العودة إلى القائمة", "Index")
+        </div>
+    }
+</div>

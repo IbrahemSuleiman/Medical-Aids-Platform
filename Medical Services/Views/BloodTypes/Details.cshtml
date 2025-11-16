@@ -1,0 +1,35 @@
+﻿@model Medical_Services.Models.BloodType
+
+@{
+    ViewBag.Title = "Details";
+    Layout = "~/Views/Shared/_MainLayout.cshtml";
+}
+
+<h2>Details</h2>
+
+<div>
+    <h4>BloodType</h4>
+    <hr />
+    <dl class="dl-horizontal">
+        <dt>
+            @Html.DisplayNameFor(model => model.bloodtypecategory.CategoryName)
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.bloodtypecategory.CategoryName)
+        </dd>
+
+        <dt>
+            @Html.DisplayNameFor(model => model.Rhesus)
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.Rhesus)
+        </dd>
+
+    </dl>
+</div>
+<p>
+    @Html.ActionLink("Edit", "Edit", new { id = Model.Id }) |
+    @Html.ActionLink("العودة إلى القائمة", "Index")
+</p>

@@ -1,0 +1,79 @@
+﻿@model Medical_Services.Models.MedicineRequest
+@using Microsoft.AspNet.Identity
+@using Medical_Services.Models
+
+@{
+    Layout = "~/Views/Shared/_MainLayout.cshtml";
+}
+@{
+    var db = new ApplicationDbContext();
+    var user = db.Users.Where(a => a.Id == Model.UserId).SingleOrDefault();
+    var medicine = db.CategoryMedicines.Where(a => a.Id == Model.MedicineCategoryId).SingleOrDefault();
+}
+
+
+<h2>تفاصيل إعلان احتياج دواء</h2>
+
+<div>
+    <hr />
+    <dl class="dl-horizontal">
+        <dt>
+            اسم ناشر الإعلان
+        </dt>
+        <dd>
+            @user.UserName
+        </dd>
+
+        <dt>
+            @Html.DisplayNameFor(model => user.UserType)
+        </dt>
+        <dd>
+            @user.UserType
+        </dd>
+
+
+        <dt>
+            @Html.DisplayNameFor(model => model.MedicineName)
+        </dt>
+        <dd>
+            @Model.MedicineName
+        </dd>
+
+        <dt>@Html.DisplayNameFor(model => model.MedicineCategoryId)</dt>
+        <dd>
+            @medicine.CategoryName
+        </dd>
+
+        <dt>@Html.DisplayNameFor(model => model.Quantity)</dt>
+        <dd>@Model.Quantity</dd>
+
+        <dt>@Html.DisplayNameFor(model => model.Note  )</dt>
+        <dd>@Model.Note</dd>
+
+        <dt>@Html.DisplayNameFor(model => model.RequestDate  )</dt>
+        <dd>@Model.RequestDate</dd>
+
+        <dt>
+            @Html.DisplayNameFor(model => user.ImagePath)
+        </dt>
+
+        <dd>
+            <h1></h1>
+        </dd>
+
+        <dt>
+
+
+        </dt>
+
+        <dd>
+            <img src="~/uploads/@Html.DisplayFor(model=>user.ImagePath)" class="thumbnail"
+                 style="width:128px; height:128px;" />
+        </dd>
+
+    </dl>
+</div>
+<p>
+    @Html.ActionLink("التقدم إلى هذا الإعلان", "Apply_MedicineRequest", "Home", new { AddID = Model.Id }, new { @class = "btn btn-primary" })
+    @Html.ActionLink("العودة إلى الصفحة الرئيسية", "Index", new { @class = "btn btn-default" })
+</p>

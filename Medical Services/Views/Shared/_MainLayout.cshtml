@@ -1,0 +1,164 @@
+﻿<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>@ViewBag.Title - My ASP.NET Application</title>
+    @Styles.Render("~/Content/css")
+    @Scripts.Render("~/bundles/modernizr")
+    <link href="~/Content/Style.css" rel="stylesheet" />
+    <link href="~/Content/bootstrap-arabic.css" rel="stylesheet" />
+</head>
+<body>
+
+    <div class="navbar navbar-inverse navbar-fixed-top" dir="rtl">
+        <div class="container">
+            <div class="navbar-header">
+                <button type="button" class="navbar-toggle" data-toggle="collapse" data-target=".navbar-collapse">
+                    <span class="icon-bar"></span>
+                    <span class="icon-bar"></span>
+                    <span class="icon-bar"></span>
+                </button>               
+                <a href="~/Home" class="navbar-brand">
+                    <img class="image-set" src="~/Uploads/logo  (2).png"/>
+                </a>
+                
+            </div>
+            <ul class="nav navbar-nav ">
+                <li>@Html.ActionLink("الرئيسية", "Index", "Home")</li>
+            </ul>
+                
+                <div class="navbar-collapse collapse">
+                    <ul class="nav navbar-nav">
+
+                        @*//---------------------------------------------------------------*@
+                        <li class="dropdown">
+                            <a href="#" class="dropdown-toggle" data-toggle="dropdown">
+                                <span class="glyphicon glyphicon glyphicon-tint"></span>
+                                <strong>خدمات الزمر الدموية</strong>
+                                <span class="glyphicon glyphicon glyphicon-chevron-down"></span>
+                            </a>
+                            <ul class="dropdown-menu" style="width:280px">
+                                <li>
+                                    <div class="navbar-user">
+                                        <div class="row">
+                                            <div class="col-lg-6">
+                                                <a href="~/BloodDonations" class="btn btn-success btn-block">التبرع بالدم</a>
+                                                <a href="~/BloodRequests" class="btn btn-success btn-block">طلب احتياج زمرة دم</a>
+                                            </div> 
+                                            <div class="col-lg-6">
+                                                <img class="image-set" src="~/images/D5.png" style="width:80px; height:80px;" />
+                                            </div">                                           
+                                        </div>
+                                    </div>
+                                </li>
+                            </ul>
+                        </li>
+
+                        @*//---------------------------------------------------------------*@
+                        @*//---------------------------------------------------------------*@
+                        <li class="dropdown">
+                            <a href="#" class="dropdown-toggle" data-toggle="dropdown">
+                                <span class="glyphicon glyphicon glyphicon-heart-empty"></span>
+                                <strong>خدمات الأدوية</strong>
+                                <span class="glyphicon glyphicon-chevron-down"></span>
+                            </a>
+                            <ul class="dropdown-menu" style="width:280px">
+                                <li>
+                                    <div class="navbar-user">
+                                        <div class="row">
+                                            <div class="col-lg-6">
+                                                <a href="~/MedicineSupplies" class="btn btn-success btn-block">تأمين الأدوية</a>
+                                                <a href="~/MedicineRequests" class="btn btn-success btn-block">طلب احتياج لدواء</a>
+                                            </div>
+                                            <div class="col-lg-6">
+                                                <img class="image-set" src="~/images/D8.png" style="width:80px; height:80px;" />
+                                                </div">
+                                            </div>
+                                    </div>
+                                </li>
+                            </ul>
+                        </li>
+
+                        @*//---------------------------------------------------------------*@
+                        @*//---------------------------------------------------------------*@
+                        <li class="dropdown">
+                            <a href="#" class="dropdown-toggle" data-toggle="dropdown">
+                                <span class="glyphicon glyphicon glyphicon-th-list"></span>
+                                <strong>الإعلانات</strong>
+                                <span class="glyphicon glyphicon glyphicon-chevron-down"></span>
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li>
+                                    <div class="navbar-user">
+                                        <div class="row">
+                                            <div class="col-lg-12">
+                                                <a href="~/Home/BloodDonationADD" class="btn btn-success btn-block">إعلانات التبرع بالدم</a>
+                                                <a href="~/Home/BloodRequestADD" class="btn btn-success btn-block">إعلانات طلب زمر الدم</a>
+                                                <a href="~/Home/MedicineSupplyADD" class="btn btn-success btn-block">إعلانات تأمين الأدوية</a>
+                                                <a href="~/Home/MedicineRequestADD" class="btn btn-success btn-block">إعلانات طلب الأدوية </a>
+                                            </div>                                            
+                                        </div>
+                                </li>
+                            </ul>
+                        </li>
+
+                        @*//---------------------------------------------------------------*@
+                        <li>@Html.ActionLink("حول الموقع", "About", "Home")</li>
+                        <li>@Html.ActionLink("اتصل بنا", "Contact", "Home")</li>
+                        <li>
+                            @using (Html.BeginForm("Search", "Home", FormMethod.Post))
+                            {
+                                <input type="text" name="searchName" id="searchName"
+                                       placeholder="ابحث هنا" />
+                            }
+                        </li>
+                    </ul>
+                    @Html.Partial("_LoginPartial")
+                </div>
+</div>
+    </div>
+
+    <div class="container">
+        <div class="row" style="min-height:400px;">
+            @RenderBody()
+        </div>
+        <hr />        
+    </div>
+    <footer style="background-color:gray">
+        <div class="container" >
+            <div class="row">
+                
+                <div class="col-md-4">
+                    <h3 style="color:aliceblue">
+                        روابط مفيدة
+                    </h3>
+                    <ul>
+                        <li><a href="http://www.moh.gov.sy/Default.aspx?tabid=56&language=ar-YE" style="color:wheat">بنك الدم</a></li>
+                        <li><a href="http://almouwasat.sy/ar" style="color:wheat">مشفى المواساة</a></li>
+
+                    </ul>
+                </div>
+                <div class="col-md-4">
+                    <h3 style="color:aliceblue">
+                      اتصل بنا
+                    </h3>
+                    <ul>
+                        <li><a href="https://www.facebook.com" style="color:wheat">فيسبوك</a></li>
+                        <li><a href="https://twitter.com/" style="color:wheat">تويتر</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="subfooter" style="background-color:black">
+            <p style="font-size:larger">
+               دمشق، سوريا 2021
+            </p>
+        </div>
+    </footer>
+
+    @Scripts.Render("~/bundles/jquery")
+    @Scripts.Render("~/bundles/bootstrap")
+    @RenderSection("scripts", required: false)
+</body>
+</html>
